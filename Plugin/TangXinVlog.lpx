@@ -7,7 +7,7 @@
 #!tag = 阿旺の库
 
 [Argument]
-scheme = select,"Safari","墨阁阁",type=string, tag=协议头
+scheme = select,"Safari","Addons","墨阁阁",type=string, tag=协议头
 
 [Script]
 # 糖心解锁 / 去广告
