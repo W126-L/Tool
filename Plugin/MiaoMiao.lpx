@@ -10,4 +10,4 @@
 http-response https://www.pdreamer.com/aymyProd/api/getUserInfo script-path=https://raw.githubusercontent.com/W126-L/Tool/master/Scripts/MiaoMiao.js, requires-body=true, timeout=60, tag=让我喵喵, img-url=https://raw.githubusercontent.com/W126-L/Tool/main/IconSet/108px/MiaoMiao.png
 
 [MITM]
-hostname = www.letmemm.com
+hostname = www.pdreamer.com
