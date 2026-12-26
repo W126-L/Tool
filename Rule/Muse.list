@@ -1,0 +1,15 @@
+# NAME: Muse
+# AUTHOR: Hernandez
+# DESCRIPTION: Muse by Meta - muse.ai and agent.meta.ai routing rules for Loon
+# UPDATED: 2026-12-27
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 2
+# TOTAL: 3
+
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,agent.meta.ai
+DOMAIN,api.meta.ai
+
+# Optional: uncomment the line below if you also want all of Meta AI
+# (meta.ai and its subdomains) to use the same policy as Muse.
+# DOMAIN-SUFFIX,meta.ai
