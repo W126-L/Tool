@@ -1,0 +1,12 @@
+# NAME: Muse（分流规则）
+
+DOMAIN-SUFFIX,muse.ai
+
+DOMAIN-SUFFIX,meta.ai
+
+DOMAIN-SUFFIX,metaaivm.com
+
+DOMAIN,graph.facebook.com
+
+DOMAIN-KEYWORD,meta
+DOMAIN-KEYWORD,muse
