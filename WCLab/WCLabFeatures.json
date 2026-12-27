@@ -1,0 +1,3922 @@
+{
+  "timestamp": 1796546374,
+  "categories": [
+  {
+      "id": "visual",
+      "title": "界面与视觉",
+      "symbol": "sparkles",
+      "i18n": {
+        "en": {
+          "title": "Interface"
+        },
+        "zh-Hant": {
+          "title": "介面與視覺"
+        },
+        "vi": {
+          "title": "Giao diện"
+        }
+      }
+    },
+    {
+      "id": "chat",
+      "title": "聊天体验",
+      "symbol": "bubble.left.and.bubble.right",
+      "i18n": {
+        "en": {
+          "title": "Chats"
+        },
+        "zh-Hant": {
+          "title": "聊天體驗"
+        },
+        "vi": {
+          "title": "Trò chuyện"
+        }
+      }
+    },
+    {
+      "id": "moments",
+      "title": "朋友圈",
+      "symbol": "camera.aperture",
+      "i18n": {
+        "en": {
+          "title": "Moments"
+        },
+        "zh-Hant": {
+          "title": "朋友圈"
+        },
+        "vi": {
+          "title": "Khoảnh khắc"
+        }
+      }
+    },
+    {
+      "id": "utility",
+      "title": "实用功能",
+      "symbol": "wrench.and.screwdriver",
+      "i18n": {
+        "en": {
+          "title": "Tools"
+        },
+        "zh-Hant": {
+          "title": "實用功能"
+        },
+        "vi": {
+          "title": "Tiện ích"
+        }
+      }
+    },
+    {
+      "id": "experimental",
+      "title": "实验性",
+      "symbol": "testtube.2",
+      "i18n": {
+        "en": {
+          "title": "Experimental"
+        },
+        "zh-Hant": {
+          "title": "實驗性"
+        },
+        "vi": {
+          "title": "Đang thử nghiệm"
+        }
+      }
+    },
+    { "id": "chat_camera", "title": "聊天拍摄", "symbol": "camera" },
+    { "id": "scan", "title": "扫一扫", "symbol": "qrcode.viewfinder" },
+    { "id": "voip", "title": "通话", "symbol": "phone" },
+    { "id": "home", "title": "首页", "symbol": "house" },
+    { "id": "contacts", "title": "通讯录", "symbol": "person.2" },
+    { "id": "chatroom", "title": "群聊", "symbol": "person.3" },
+    { "id": "favorites", "title": "收藏", "symbol": "star" },
+    { "id": "schedule", "title": "提醒", "symbol": "alarm" },
+    { "id": "moments", "title": "朋友圈", "symbol": "camera.aperture" },
+    { "id": "status", "title": "状态", "symbol": "circle.dashed" },
+    { "id": "search", "title": "搜索", "symbol": "magnifyingglass" },
+    { "id": "voice", "title": "语音与听写", "symbol": "mic" },
+    { "id": "emoticon", "title": "表情", "symbol": "face.smiling" },
+    { "id": "xiaowei", "title": "问小微", "symbol": "sparkles" },
+    { "id": "note", "title": "笔记", "symbol": "note.text" },
+    { "id": "message", "title": "消息与多选", "symbol": "message" },
+    { "id": "album", "title": "相册与视频", "symbol": "photo.on.rectangle" },
+    { "id": "migration", "title": "迁移与备份", "symbol": "arrow.triangle.2.circlepath" },
+    { "id": "system", "title": "系统与界面", "symbol": "gear" },
+    { "id": "ad", "title": "广告", "symbol": "megaphone" },
+    { "id": "appbrand", "title": "小程序", "symbol": "square.grid.2x2" },
+    { "id": "official_account", "title": "公众号", "symbol": "doc.text" },
+    { "id": "finder", "title": "视频号", "symbol": "play.rectangle" },
+    { "id": "other", "title": "其他", "symbol": "ellipsis" }
+  ],
+  "features": [
+  {
+      "id": "clicfg_ios26_redesign_enabled",
+      "title": "液态玻璃界面",
+      "desc": "在非 iPhone Duo 机型上启用微信 8.0.81 液态玻璃界面设计。",
+      "category": "visual",
+      "keys": [
+        {
+          "key": "clicfg_ios26_redesign_enabled",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Liquid Glass Interface",
+          "desc": "Turns on WeChat 8.0.81's Liquid Glass design on iPhones other than iPhone Duo."
+        },
+        "zh-Hant": {
+          "title": "液態玻璃介面",
+          "desc": "在非 iPhone Duo 機型上啟用微信 8.0.81 液態玻璃介面設計。"
+        },
+        "vi": {
+          "title": "Giao diện Liquid Glass",
+          "desc": "Bật thiết kế Liquid Glass của WeChat 8.0.81 trên các iPhone không phải iPhone Duo."
+        }
+      }
+    },
+    {
+      "id": "clicfg_video_msg_new_interaction",
+      "title": "全屏视频新交互",
+      "desc": "全屏看视频换用新的底部控制条和进度条，可保存视频帧；开了液态玻璃界面要一起打开。",
+      "category": "visual",
+      "keys": [
+        {
+          "key": "clicfg_video_msg_new_interaction",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "New Full-Screen Video Controls",
+          "desc": "Full-screen video gets the new bottom controls and progress bar, and you can save video frames. Turn this on together with Liquid Glass Interface."
+        },
+        "zh-Hant": {
+          "title": "全螢幕影片新互動",
+          "desc": "全螢幕看影片換用新的底部控制列和進度條，可儲存影片畫面；開了液態玻璃介面要一起開啟。"
+        },
+        "vi": {
+          "title": "Điều khiển video toàn màn hình mới",
+          "desc": "Video toàn màn hình dùng thanh điều khiển và thanh tiến trình mới, có thể lưu khung hình video. Hãy bật cùng Giao diện Liquid Glass."
+        }
+      }
+    },
+    {
+      "id": "clicfg_main_frame_menu_search_entry",
+      "title": "首页右上角搜索",
+      "desc": "首页顶部搜索框滑出后，在右上角加号旁显示搜索入口（8.0.71+）。",
+      "category": "visual",
+      "keys": [
+        {
+          "key": "clicfg_main_frame_menu_search_entry",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Search Button on Chats",
+          "desc": "After the search bar scrolls away on Chats, a search button appears next to + at the top right (8.0.71+)."
+        },
+        "zh-Hant": {
+          "title": "首頁右上角搜尋",
+          "desc": "首頁頂部搜尋框滑出後，在右上角加號旁顯示搜尋入口（8.0.71+）。"
+        },
+        "vi": {
+          "title": "Nút tìm kiếm ở trang Trò chuyện",
+          "desc": "Khi thanh tìm kiếm cuộn khỏi trang Trò chuyện, nút tìm kiếm sẽ hiện cạnh dấu + ở góc trên bên phải (8.0.71+)."
+        }
+      }
+    },
+    {
+      "id": "clicfg_main_session_aggregation_enable",
+      "title": "双击未读视图",
+      "desc": "双击底部「微信」标签打开未读消息聚合视图。",
+      "category": "visual",
+      "keys": [
+        {
+          "key": "clicfg_main_session_aggregation_enable",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Double-Tap for Unread",
+          "desc": "Double-tap the Chats tab to open a view of all unread messages."
+        },
+        "zh-Hant": {
+          "title": "雙擊未讀視圖",
+          "desc": "雙擊底部「微信」標籤開啟未讀訊息聚合視圖。"
+        },
+        "vi": {
+          "title": "Nhấn đúp xem tin chưa đọc",
+          "desc": "Nhấn đúp thẻ Trò chuyện để mở chế độ xem gộp các tin nhắn chưa đọc."
+        }
+      }
+    },
+    {
+      "id": "clicfg_apns_content_new_setting_ui",
+      "title": "通知显示头像",
+      "desc": "启用系统通知设置中的头像显示选项。",
+      "category": "visual",
+      "keys": [
+        {
+          "key": "clicfg_apns_content_new_setting_ui",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Profile Photos in Notifications",
+          "desc": "Adds the option to show profile photos in notification settings."
+        },
+        "zh-Hant": {
+          "title": "通知顯示大頭貼",
+          "desc": "啟用系統通知設定中的大頭貼顯示選項。"
+        },
+        "vi": {
+          "title": "Ảnh đại diện trong thông báo",
+          "desc": "Bật tùy chọn hiển thị ảnh đại diện trong cài đặt thông báo."
+        }
+      }
+    },
+    {
+      "id": "dark_bubble_style",
+      "title": "深色气泡",
+      "desc": "深色模式下聊天气泡换用新配色。",
+      "category": "visual",
+      "keys": [
+        {
+          "key": "clicfg_dark_bubble_style",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Dark Bubbles",
+          "desc": "Chat bubbles use new colors in Dark Mode."
+        },
+        "zh-Hant": {
+          "title": "深色氣泡",
+          "desc": "深色模式下聊天氣泡換用新配色。"
+        },
+        "vi": {
+          "title": "Bong bóng tối",
+          "desc": "Bong bóng chat dùng màu mới ở Chế độ tối."
+        }
+      }
+    },
+    {
+      "id": "new_contacts_search",
+      "title": "通讯录独立搜索",
+      "desc": "换用新版通讯录：顶部入口合并，点搜索框进只搜联系人的独立搜索页，不再跳到全局搜索。",
+      "category": "visual",
+      "keys": [
+        {
+          "key": "clicfg_use_new_contacts_vc",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_use_contacts_search_page",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Contacts Search",
+          "desc": "Switches to the new Contacts: the top entries are merged, and the search bar opens a page that searches only contacts instead of global search."
+        },
+        "zh-Hant": {
+          "title": "通訊錄獨立搜尋",
+          "desc": "換用新版通訊錄：頂部入口合併，點搜尋框進只搜聯絡人的獨立搜尋頁，不再跳到全域搜尋。"
+        },
+        "vi": {
+          "title": "Tìm kiếm riêng trong Danh bạ",
+          "desc": "Dùng Danh bạ mới: gộp các mục ở trên cùng, nhấn thanh tìm kiếm sẽ mở trang chỉ tìm liên hệ thay vì tìm kiếm chung."
+        }
+      }
+    },
+    {
+      "id": "clicfg_new_friend_time_display_open_switch",
+      "title": "新的朋友显示时间",
+      "desc": "「新的朋友」列表每条申请下面显示时间。",
+      "category": "visual",
+      "keys": [
+        {
+          "key": "clicfg_new_friend_time_display_open_switch",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Times in New Friends",
+          "desc": "Shows the time under each request in New Friends."
+        },
+        "zh-Hant": {
+          "title": "新的朋友顯示時間",
+          "desc": "「新的朋友」列表每條申請下面顯示時間。"
+        },
+        "vi": {
+          "title": "Hiện thời gian ở Bạn bè mới",
+          "desc": "Hiện thời gian dưới mỗi lời mời trong danh sách Bạn bè mới."
+        }
+      }
+    },
+    {
+      "id": "clicfg_chat_album_pagesheet_mode",
+      "title": "聊天窗半屏相册",
+      "desc": "聊天窗口点击相册时，以半屏 Sheet 方式展开相册选择器。",
+      "category": "chat",
+      "keys": [
+        {
+          "key": "clicfg_chat_album_pagesheet_mode",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Half-Sheet Photos in Chats",
+          "desc": "Tapping Photos in a chat opens the photo picker as a half-height sheet."
+        },
+        "zh-Hant": {
+          "title": "聊天視窗半螢幕相簿",
+          "desc": "聊天視窗點擊相簿時，以半螢幕 Sheet 方式展開相簿選擇器。"
+        },
+        "vi": {
+          "title": "Chọn ảnh nửa màn hình trong chat",
+          "desc": "Khi nhấn Ảnh trong cuộc trò chuyện, trình chọn ảnh sẽ mở dạng Sheet nửa màn hình."
+        }
+      }
+    },
+    {
+      "id": "clicfg_voip_open_contact_profile",
+      "title": "通话中进对方资料页",
+      "desc": "通话中点击对方头像可进入其资料页。",
+      "category": "chat",
+      "keys": [
+        {
+          "key": "clicfg_voip_open_contact_profile",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Open Profile During a Call",
+          "desc": "During a call, tap the other person's avatar to open their profile."
+        },
+        "zh-Hant": {
+          "title": "通話中進對方資料頁",
+          "desc": "通話中點擊對方頭像可進入其資料頁。"
+        },
+        "vi": {
+          "title": "Mở trang hồ sơ khi đang gọi",
+          "desc": "Khi đang gọi, chạm vào ảnh đại diện của đối phương để mở trang hồ sơ."
+        }
+      }
+    },
+    {
+      "id": "clicfg_voip_mp_horizontal_split_ios",
+      "title": "多人视频通话水平分屏",
+      "desc": "多人视频通话时画面以水平分屏方式排列。",
+      "category": "chat",
+      "keys": [
+        {
+          "key": "clicfg_voip_mp_horizontal_split_ios",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Horizontal Split in Group Video Calls",
+          "desc": "In a group video call, participants are arranged in a horizontal split layout."
+        },
+        "zh-Hant": {
+          "title": "多人視訊通話水平分割",
+          "desc": "多人視訊通話時畫面以水平分割方式排列。"
+        },
+        "vi": {
+          "title": "Chia đôi màn hình ngang khi gọi video nhóm",
+          "desc": "Khi gọi video nhóm, các khung hình được sắp xếp theo kiểu chia đôi màn hình ngang."
+        }
+      }
+    },
+    {
+      "id": "clicfg_voip_float_card_layout_wrap_ios",
+      "title": "来电悬浮卡长昵称换行",
+      "desc": "来电顶部悬浮卡片在昵称过长时自动换行显示。",
+      "category": "chat",
+      "keys": [
+        {
+          "key": "clicfg_voip_float_card_layout_wrap_ios",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Wrap Long Names on Call Banner",
+          "desc": "The incoming-call banner at the top wraps long nicknames onto multiple lines."
+        },
+        "zh-Hant": {
+          "title": "來電懸浮卡長暱稱換行",
+          "desc": "來電頂部懸浮卡片在暱稱過長時自動換行顯示。"
+        },
+        "vi": {
+          "title": "Xuống dòng tên dài trên thẻ cuộc gọi",
+          "desc": "Thẻ cuộc gọi đến ở trên cùng sẽ xuống dòng khi biệt danh quá dài."
+        }
+      }
+    },
+    {
+      "id": "clicfg_voip_non_duo_layout_menu_ios",
+      "title": "视频通话我的画面调节",
+      "desc": "视频通话时可通过菜单调节自己画面的位置与布局。",
+      "category": "chat",
+      "keys": [
+        {
+          "key": "clicfg_voip_non_duo_layout_menu_ios",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Adjust Your Own Video in Calls",
+          "desc": "During a video call, use a menu to adjust the position and layout of your own picture."
+        },
+        "zh-Hant": {
+          "title": "視訊通話我的畫面調整",
+          "desc": "視訊通話時可透過選單調整自己畫面的位置與版面。"
+        },
+        "vi": {
+          "title": "Điều chỉnh khung hình của bạn khi gọi video",
+          "desc": "Khi gọi video, dùng menu để điều chỉnh vị trí và bố cục khung hình của bạn."
+        }
+      }
+    },
+    {
+      "id": "fav_multi_select_send",
+      "title": "收藏多选发送",
+      "desc": "进入收藏后可多选条目，批量转发发送给好友或群。",
+      "category": "chat",
+      "keys": [
+        {
+          "key": "clicfg_fav_new_multselect",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_fav_chat_multi_select_enable",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Multi-Select Favorites to Send",
+          "desc": "In Favorites, select several items and forward them to friends or groups at once."
+        },
+        "zh-Hant": {
+          "title": "收藏多選傳送",
+          "desc": "進入收藏後可多選項目，批次轉發傳送給好友或群組。"
+        },
+        "vi": {
+          "title": "Chọn nhiều mục Yêu thích để gửi",
+          "desc": "Trong Yêu thích, chọn nhiều mục và chuyển tiếp đến bạn bè hoặc nhóm cùng lúc."
+        }
+      }
+    },
+    {
+      "id": "clicfg_voice_trans_emoji_recommend",
+      "title": "语音转文字联动推荐表情",
+      "desc": "语音转文字输入时联动推荐表情。",
+      "category": "chat",
+      "keys": [
+        {
+          "key": "clicfg_voice_trans_emoji_recommend",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Sticker Suggestions in Voice-to-Text",
+          "desc": "Suggests stickers while using voice-to-text input."
+        },
+        "zh-Hant": {
+          "title": "語音轉文字連動推薦表情",
+          "desc": "語音轉文字輸入時連動推薦表情。"
+        },
+        "vi": {
+          "title": "Gợi ý nhãn dán khi chuyển giọng nói thành văn bản",
+          "desc": "Gợi ý nhãn dán khi nhập bằng chuyển giọng nói thành văn bản."
+        }
+      }
+    },
+    {
+      "id": "clicfg_voice_trans_at_user",
+      "title": "语音转文字支持 @人",
+      "desc": "语音转文字输入支持 @ 成员。",
+      "category": "chat",
+      "keys": [
+        {
+          "key": "clicfg_voice_trans_at_user",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Mentions in Voice-to-Text",
+          "desc": "Voice-to-text input supports @mentioning people."
+        },
+        "zh-Hant": {
+          "title": "語音轉文字支援 @人",
+          "desc": "語音轉文字輸入支援 @ 成員。"
+        },
+        "vi": {
+          "title": "Nhắc tên trong chuyển giọng nói thành văn bản",
+          "desc": "Nhập bằng chuyển giọng nói thành văn bản hỗ trợ @nhắc tên."
+        }
+      }
+    },
+    {
+      "id": "clicfg_image_edit_add_to_emoticon",
+      "title": "图片编辑后加为表情",
+      "desc": "图片编辑完成后可直接添加到表情。",
+      "category": "chat",
+      "keys": [
+        {
+          "key": "clicfg_image_edit_add_to_emoticon",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Add Edited Image to Stickers",
+          "desc": "After editing an image, add it directly to your stickers."
+        },
+        "zh-Hant": {
+          "title": "圖片編輯後加為表情",
+          "desc": "圖片編輯完成後可直接加入表情。"
+        },
+        "vi": {
+          "title": "Thêm ảnh đã chỉnh sửa vào nhãn dán",
+          "desc": "Sau khi chỉnh sửa ảnh, thêm trực tiếp vào nhãn dán."
+        }
+      }
+    },
+    {
+      "id": "clicfg_multimsg_copy_open_type",
+      "title": "新版多选复制",
+      "desc": "启用微信新版消息多选复制（8.0.71+，复制后使用微信自带粘贴发送）。",
+      "category": "chat",
+      "keys": [
+        {
+          "key": "clicfg_multimsg_copy_open_type",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "New Multi-Select Copy",
+          "desc": "Turns on WeChat's new copy for multiple selected messages (8.0.71+). Use WeChat's own paste to send them."
+        },
+        "zh-Hant": {
+          "title": "新版多選複製",
+          "desc": "啟用微信新版訊息多選複製（8.0.71+，複製後使用微信內建貼上傳送）。"
+        },
+        "vi": {
+          "title": "Sao chép nhiều tin nhắn kiểu mới",
+          "desc": "Bật tính năng sao chép nhiều tin nhắn mới của WeChat (8.0.71+), sau khi sao chép hãy dùng chức năng dán của WeChat để gửi."
+        }
+      }
+    },
+    {
+      "id": "clicfg_msg_media_group_enabled",
+      "title": "图片堆叠合并",
+      "desc": "连续发送的多张图片折叠为堆叠卡片展示。",
+      "category": "chat",
+      "keys": [
+        {
+          "key": "clicfg_msg_media_group_enabled",
+          "value": "2"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Stacked Photos",
+          "desc": "Several photos sent in a row are shown as one stacked card."
+        },
+        "zh-Hant": {
+          "title": "圖片堆疊合併",
+          "desc": "連續傳送的多張圖片摺疊為堆疊卡片顯示。"
+        },
+        "vi": {
+          "title": "Gộp ảnh thành chồng",
+          "desc": "Nhiều ảnh gửi liên tiếp sẽ hiển thị gộp thành một chồng thẻ."
+        }
+      }
+    },
+    {
+      "id": "moments_hdr_videos",
+      "title": "朋友圈 HDR 视频",
+      "desc": "朋友圈支持 HDR 视频播放与导出。",
+      "category": "moments",
+      "keys": [
+        {
+          "key": "clicfg_moments_can_play_hdr_videos",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_moments_can_export_hdr_videos",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "HDR Videos in Moments",
+          "desc": "Moments can play and export HDR videos."
+        },
+        "zh-Hant": {
+          "title": "朋友圈 HDR 影片",
+          "desc": "朋友圈支援 HDR 影片播放與匯出。"
+        },
+        "vi": {
+          "title": "Video HDR trong Khoảnh khắc",
+          "desc": "Khoảnh khắc có thể phát và xuất video HDR."
+        }
+      }
+    },
+    {
+      "id": "clicfg_moments_publish_progress_enable",
+      "title": "朋友圈发布进度条",
+      "desc": "发布朋友圈时显示上传进度条。",
+      "category": "moments",
+      "keys": [
+        {
+          "key": "clicfg_moments_publish_progress_enable",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Posting Progress Bar in Moments",
+          "desc": "Shows an upload progress bar while posting to Moments."
+        },
+        "zh-Hant": {
+          "title": "朋友圈發佈進度條",
+          "desc": "發佈朋友圈時顯示上傳進度條。"
+        },
+        "vi": {
+          "title": "Thanh tiến trình khi đăng Khoảnh khắc",
+          "desc": "Hiển thị thanh tiến trình tải lên khi đăng Khoảnh khắc."
+        }
+      }
+    },
+    {
+      "id": "moments_flutter_user_page",
+      "title": "朋友圈个人页改版",
+      "desc": "新版 Flutter 个人页：年/月/日分栏与相册入口，「我 → 朋友圈」走新版入口。",
+      "category": "moments",
+      "keys": [
+        {
+          "key": "clicfg_moments_flutter_user_page",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_moments_jump_to_self_page",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "New Moments Profile",
+          "desc": "The new Flutter profile page with year/month/day sections and an album entry. Me → Moments opens the new page."
+        },
+        "zh-Hant": {
+          "title": "朋友圈個人頁改版",
+          "desc": "新版 Flutter 個人頁：年/月/日分欄與相簿入口，「我 → 朋友圈」走新版入口。"
+        },
+        "vi": {
+          "title": "Trang cá nhân Khoảnh khắc mới",
+          "desc": "Trang cá nhân Flutter mới với các mục năm/tháng/ngày và lối vào album; Tôi → Khoảnh khắc mở trang mới."
+        }
+      }
+    },
+    {
+      "id": "moments_like_easter_egg",
+      "title": "朋友圈点赞彩蛋",
+      "desc": "浏览朋友圈、自己发的动态被点赞、个人相册页显示点赞彩蛋。",
+      "category": "moments",
+      "keys": [
+        {
+          "key": "clicfg_moments_like_easter_egg_browse_enabled_2026",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_moments_like_easter_egg_post_enabled_2026",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_moments_like_easter_egg_album_enabled_2026",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Easter Eggs for Likes in Moments",
+          "desc": "Shows Easter eggs for likes while browsing Moments, when your own posts get likes, and on your album page."
+        },
+        "zh-Hant": {
+          "title": "朋友圈按讚彩蛋",
+          "desc": "瀏覽朋友圈、自己發的動態被按讚、個人相簿頁顯示按讚彩蛋。"
+        },
+        "vi": {
+          "title": "Trứng Phục sinh cho lượt thích ở Khoảnh khắc",
+          "desc": "Hiện Trứng Phục sinh cho lượt thích khi xem Khoảnh khắc, khi bài của bạn được thích và ở trang album cá nhân."
+        }
+      }
+    },
+    {
+      "id": "moments_like_easter_egg_confetti",
+      "title": "点赞彩蛋撒花",
+      "desc": "点赞彩蛋带撒花效果，不受活动时间限制。需同时开启「朋友圈点赞彩蛋」。",
+      "category": "moments",
+      "keys": [
+        {
+          "key": "clicfg_moments_like_easter_egg_confetti_enabled_2026",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_moments_like_easter_egg_confetti_ignore_active_time_2026",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Confetti for Like Easter Eggs",
+          "desc": "Adds confetti to Easter eggs for likes, regardless of campaign dates. Turn on Easter Eggs for Likes in Moments as well."
+        },
+        "zh-Hant": {
+          "title": "按讚彩蛋撒花",
+          "desc": "按讚彩蛋帶撒花效果，不受活動時間限制。需同時開啟「朋友圈按讚彩蛋」。"
+        },
+        "vi": {
+          "title": "Hoa giấy cho Trứng Phục sinh lượt thích",
+          "desc": "Thêm hiệu ứng hoa giấy cho Trứng Phục sinh lượt thích, không giới hạn thời gian sự kiện. Cần bật cả “Trứng Phục sinh cho lượt thích ở Khoảnh khắc”."
+        }
+      }
+    },
+    {
+      "id": "moments_post_without_action_sheet",
+      "title": "发朋友圈直接进相册",
+      "desc": "点朋友圈右上角相机不再弹出「拍摄 / 从相册选择」，直接进相册，拍摄按钮放在相册里。",
+      "category": "moments",
+      "keys": [
+        {
+          "key": "clicfg_moments_post_without_action_sheet",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Post to Moments from Photos",
+          "desc": "The camera button at the top right of Moments opens your photos directly instead of asking Camera / Choose from Photos. The camera button is inside the photo picker."
+        },
+        "zh-Hant": {
+          "title": "發朋友圈直接進相簿",
+          "desc": "點朋友圈右上角相機不再彈出「拍攝 / 從照片圖庫選擇」，直接進相簿，拍攝按鈕放在相簿裡。"
+        },
+        "vi": {
+          "title": "Đăng Khoảnh khắc vào thẳng Ảnh",
+          "desc": "Nhấn máy ảnh ở góc trên bên phải Khoảnh khắc sẽ mở thẳng Ảnh thay vì hỏi “Camera / Chọn từ Ảnh”; nút chụp nằm trong trình chọn ảnh."
+        }
+      }
+    },
+    {
+      "id": "clicfg_voip_ignore_ability_enhancement",
+      "title": "1小时内隐藏来电",
+      "desc": "来电铃声页新增「1 小时内隐藏他的来电」选项（8.0.72+）。",
+      "category": "utility",
+      "keys": [
+        {
+          "key": "clicfg_voip_ignore_ability_enhancement",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Hide Calls for 1 Hour",
+          "desc": "Adds “Hide his calls for 1 hour” to the incoming call screen (8.0.72+)."
+        },
+        "zh-Hant": {
+          "title": "1小時內隱藏來電",
+          "desc": "來電鈴聲頁新增「1 小時內隱藏他的來電」選項（8.0.72+）。"
+        },
+        "vi": {
+          "title": "Ẩn cuộc gọi trong 1 giờ",
+          "desc": "Thêm tùy chọn “Ẩn cuộc gọi của anh ấy trong 1 giờ” ở màn hình cuộc gọi đến (8.0.72+)."
+        }
+      }
+    },
+    {
+      "id": "clicfg_fav_turn_to_note_in_longclick_ios_enable",
+      "title": "收藏长按转笔记",
+      "desc": "长按收藏条目可直接转为笔记。",
+      "category": "utility",
+      "keys": [
+        {
+          "key": "clicfg_fav_turn_to_note_in_longclick_ios_enable",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Long-Press Favorite to Note",
+          "desc": "Long-press a favorite item to turn it into a note."
+        },
+        "zh-Hant": {
+          "title": "收藏長按轉筆記",
+          "desc": "長按收藏項目可直接轉為筆記。"
+        },
+        "vi": {
+          "title": "Nhấn giữ mục Yêu thích để tạo ghi chú",
+          "desc": "Nhấn giữ một mục yêu thích để chuyển thành ghi chú."
+        }
+      }
+    },
+    {
+      "id": "clicfg_fav_live_photo_ios",
+      "title": "收藏支持实况图",
+      "desc": "收藏支持保存与查看实况照片（8.0.81+）。",
+      "category": "utility",
+      "keys": [
+        {
+          "key": "clicfg_fav_live_photo_ios",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Live Photos in Favorites",
+          "desc": "Favorites can save and view Live Photos (8.0.81+)."
+        },
+        "zh-Hant": {
+          "title": "收藏支援實況圖",
+          "desc": "收藏支援儲存與檢視實況照片（8.0.81+）。"
+        },
+        "vi": {
+          "title": "Ảnh trực tiếp trong Yêu thích",
+          "desc": "Yêu thích có thể lưu và xem Ảnh trực tiếp (8.0.81+)."
+        }
+      }
+    },
+    {
+      "id": "clicfg_contact_remark_voice_input_open_switch",
+      "title": "备注页语音输入",
+      "desc": "联系人备注页支持语音输入（8.0.79+）。",
+      "category": "utility",
+      "keys": [
+        {
+          "key": "clicfg_contact_remark_voice_input_open_switch",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Voice Input on Remark Page",
+          "desc": "The contact remark page supports voice input (8.0.79+)."
+        },
+        "zh-Hant": {
+          "title": "備註頁語音輸入",
+          "desc": "聯絡人備註頁支援語音輸入（8.0.79+）。"
+        },
+        "vi": {
+          "title": "Nhập bằng giọng nói ở trang ghi chú",
+          "desc": "Trang ghi chú liên hệ hỗ trợ nhập bằng giọng nói (8.0.79+)."
+        }
+      }
+    },
+    {
+      "id": "clicfg_ting_single_audio_auto_play",
+      "title": "连续朗读",
+      "desc": "启用旧版「从当前听」连续朗读能力。",
+      "category": "utility",
+      "keys": [
+        {
+          "key": "clicfg_ting_single_audio_auto_play",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Continuous Read Aloud",
+          "desc": "Brings back the old Continue Playing option for reading messages aloud one after another."
+        },
+        "zh-Hant": {
+          "title": "連續朗讀",
+          "desc": "啟用舊版「從目前聽」連續朗讀能力。"
+        },
+        "vi": {
+          "title": "Đọc to liên tục",
+          "desc": "Bật lại tùy chọn “Tiếp tục phát” cũ để đọc to các tin nhắn liên tiếp."
+        }
+      }
+    },
+    {
+      "id": "clicfg_quick_edit_contact_remark_switch",
+      "title": "个人主页快速备注",
+      "desc": "联系人个人主页右上角新增快速编辑备注入口。",
+      "category": "utility",
+      "keys": [
+        {
+          "key": "clicfg_quick_edit_contact_remark_switch",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Quick Remarks on Profiles",
+          "desc": "Adds a button at the top right of a contact's profile to edit the remark quickly."
+        },
+        "zh-Hant": {
+          "title": "個人主頁快速備註",
+          "desc": "聯絡人個人主頁右上角新增快速編輯備註入口。"
+        },
+        "vi": {
+          "title": "Sửa ghi chú nhanh trên trang cá nhân",
+          "desc": "Thêm nút sửa ghi chú nhanh ở góc trên bên phải trang cá nhân của liên hệ."
+        }
+      }
+    },
+    {
+      "id": "clicfg_inviter_user_all_member_can_see",
+      "title": "群成员进群方式可见",
+      "desc": "非群主与管理员也可在群成员资料中查看进群方式与进群时间（8.0.79+）。",
+      "category": "utility",
+      "keys": [
+        {
+          "key": "clicfg_inviter_user_all_member_can_see",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "See How Members Joined",
+          "desc": "Members who aren't the owner or an admin can also see how and when each member joined on their profile (8.0.79+)."
+        },
+        "zh-Hant": {
+          "title": "群組成員入群方式可見",
+          "desc": "非群主與管理員也可在群組成員資料中查看入群方式與入群時間（8.0.79+）。"
+        },
+        "vi": {
+          "title": "Xem cách thành viên vào nhóm",
+          "desc": "Thành viên không phải chủ nhóm hay quản trị viên cũng xem được cách thức và thời điểm vào nhóm trong hồ sơ thành viên (8.0.79+)."
+        }
+      }
+    },
+    {
+      "id": "clicfg_login_passkey_entry_ios",
+      "title": "通行密钥",
+      "desc": "国区账号也能在「账号与安全」里创建通行密钥。",
+      "category": "experimental",
+      "keys": [
+        {
+          "key": "clicfg_login_passkey_entry_ios",
+          "value": "1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Passkey",
+          "desc": "Accounts registered in mainland China can also create a passkey in Account Security."
+        },
+        "zh-Hant": {
+          "title": "通行金鑰",
+          "desc": "國區帳號也能在「賬號與安全」裡建立通行金鑰。"
+        },
+        "vi": {
+          "title": "Mật mã (Passkey)",
+          "desc": "Tài khoản đăng ký ở Trung Quốc đại lục cũng tạo được mật mã trong “Bảo mật tài khoản”."
+        }
+      }
+    },
+    {
+      "id": "chat_camera_auto_macro",
+      "title": "聊天拍摄：自动微距",
+      "desc": "开启聊天拍摄自动微距",
+      "category": "chat_camera",
+      "keys": [
+        { "key": "clicfg_c2c_sight_auto_macro_switch_function_enabled", "value": "1" },
+        { "key": "clicfg_c2c_sight_auto_macro_use_normal_session_enable", "value": "1" }
+      ]
+    },
+    {
+      "id": "chat_camera_zoom_control",
+      "title": "聊天拍摄：变焦倍率控件",
+      "desc": "iOS 18 起支持变焦倍率控件",
+      "category": "chat_camera",
+      "keys": [
+        { "key": "clicfg_c2c_sight_zoom_factor_control_function_enabled", "value": "1" },
+        { "key": "clicfg_c2c_sight_zoom_factor_control_function_is_support_switch", "value": "JSON 机型列表" },
+        { "key": "clicfg_c2c_sight_zoom_factor_control_function_max_zoom_factor", "value": "JSON 倍率配置" },
+        { "key": "clicfg_c2c_sight_zoom_factor_control_function_zoom_factors", "value": "JSON 档位配置" }
+      ]
+    },
+    {
+      "id": "chat_camera_multi_camera",
+      "title": "聊天拍摄：双摄或三摄自动切换",
+      "desc": "拍照时自动切换双摄/三摄",
+      "category": "chat_camera",
+      "keys": [
+        { "key": "clicfg_c2c_sight_take_photo_opt_use_triple_camera", "value": "1" }
+      ]
+    },
+    {
+      "id": "chat_camera_focus_switch",
+      "title": "对焦自动切镜头",
+      "desc": "iPhone 13 及以上与其他机型分支",
+      "category": "chat_camera",
+      "keys": [
+        { "key": "clicfg_camera_enable_auto_switch_camera_when_focusing", "value": "1" },
+        { "key": "clicfg_camera_enable_auto_switch_camera_when_focusing_others", "value": "1" },
+        { "key": "clicfg_camera_auto_switch_camera_when_focusing_lensposition", "value": "浮点阈值" }
+      ]
+    },
+    {
+      "id": "chat_camera_lens_transition",
+      "title": "聊天拍摄：镜头切换过渡动画",
+      "desc": "镜头切换过渡动画及参数",
+      "category": "chat_camera",
+      "keys": [
+        { "key": "clicfg_c2c_sight_lens_switch_transition_enable", "value": "1" },
+        { "key": "clicfg_c2c_sight_lens_switch_transition_duration_ms", "value": "80–2000 毫秒" },
+        { "key": "clicfg_c2c_sight_lens_switch_transition_scale_permille", "value": "1000–1500 ‰" }
+      ]
+    },
+    {
+      "id": "chat_camera_lock_3a",
+      "title": "聊天拍摄：拍照锁定对焦、曝光及白平衡",
+      "desc": "拍照时锁定 3A",
+      "category": "chat_camera",
+      "keys": [
+        { "key": "clicfg_c2c_sight_take_photo_opt_lock_3a_enable", "value": "1" }
+      ]
+    },
+    {
+      "id": "chat_camera_quality_priority",
+      "title": "拍照速度与质量的优先级",
+      "desc": "1 快速 / 2 均衡 / 3 质量",
+      "category": "chat_camera",
+      "keys": [
+        { "key": "clicfg_c2c_sight_take_photo_opt_quality_prioritization", "value": "1 快速 / 2 均衡 / 3 质量" }
+      ]
+    },
+    {
+      "id": "chat_camera_4k_memory_gate",
+      "title": "聊天拍摄：4K 内存检查",
+      "desc": "预览 4K 时检查可用内存",
+      "category": "chat_camera",
+      "keys": [
+        { "key": "clicfg_c2c_sight_4k_memory_gate_enable", "value": "待确认" },
+        { "key": "clicfg_c2c_sight_4k_min_available_memory_mb", "value": "整数待核" },
+        { "key": "clicfg_c2c_sight_photo_max_dim_gate_enable", "value": "待确认" }
+      ]
+    },
+    {
+      "id": "chat_camera_audio_opt",
+      "title": "聊天拍摄：快门与拍摄音频优化",
+      "desc": "快门与拍摄音频优化",
+      "category": "chat_camera",
+      "keys": [
+        { "key": "clicfg_c2c_sight_audio_optimize_enable", "value": "1" }
+      ]
+    },
+    {
+      "id": "chat_camera_diagnostics",
+      "title": "聊天拍摄：采集配置统计与异常诊断",
+      "desc": "采集配置统计、异常退出诊断、独立拍摄实例",
+      "category": "chat_camera",
+      "keys": [
+        { "key": "clicfg_c2c_sight_capture_config_report_enable", "value": "1" },
+        { "key": "clicfg_c2c_sight_capture_tombstone_enable", "value": "1" },
+        { "key": "clicfg_c2c_sight_exclude_sightfacade_singleton", "value": "1" }
+      ]
+    },
+    {
+      "id": "chat_camera_takepicture_opt",
+      "title": "聊天拍摄：拍照优化流程",
+      "desc": "强制使用拍照优化流程、备用流程、优先执行拍照流程",
+      "category": "chat_camera",
+      "keys": [
+        { "key": "clicfg_c2c_sight_force_takepictureopt", "value": "1" },
+        { "key": "clicfg_c2c_sight_take_photo_fallback_enable", "value": "1" },
+        { "key": "clicfg_c2c_sight_take_photo_first", "value": "1" }
+      ]
+    },
+    {
+      "id": "chat_camera_freeze_return",
+      "title": "聊天拍摄：拍照后定格画面并快速返回",
+      "desc": "定格画面、快速返回、保留帧与模糊参数",
+      "category": "chat_camera",
+      "keys": [
+        { "key": "clicfg_c2c_sight_photo_opt_freeze_frame_quick_return_en", "value": "1" },
+        { "key": "clicfg_c2c_sight_photo_opt_freeze_frame_quick_return_timeout_ms", "value": "整数待核" },
+        { "key": "clicfg_c2c_sight_photo_return_hold_frame_blur_radius", "value": "整数待核" },
+        { "key": "clicfg_c2c_sight_photo_return_hold_frame_enable", "value": "1" },
+        { "key": "clicfg_c2c_sight_photo_return_hold_frame_fade_ms", "value": "整数待核" }
+      ]
+    },
+    {
+      "id": "chat_camera_ask_xiaowei",
+      "title": "拍照后显示「问小微」入口",
+      "desc": "拍照后问小微入口及分组配置",
+      "category": "chat_camera",
+      "keys": [
+        { "key": "clicfg_c2c_sight_take_photo_ask_xiaowei", "value": "1" },
+        { "key": "clicfg_c2c_sight_take_photo_ask_xiaowei_for_xiaowei", "value": "待确认" },
+        { "key": "clicfg_c2c_sight_take_photo_ask_xiaowei_label", "value": "1" }
+      ]
+    },
+    {
+      "id": "chat_camera_take_photo_params",
+      "title": "聊天拍摄：拍照参数与接口",
+      "desc": "保存原图、4K 采集、新版接口、WS 优化、超时与分辨率",
+      "category": "chat_camera",
+      "keys": [
+        { "key": "clicfg_c2c_sight_take_photo_opt_save_original_enable", "value": "1" },
+        { "key": "clicfg_c2c_sight_take_photo_opt_use_4k_enable", "value": "1" },
+        { "key": "clicfg_c2c_sight_take_photo_opt_use_new_api_enable", "value": "1" },
+        { "key": "clicfg_c2c_sight_take_photo_opt_ws_enable", "value": "1" },
+        { "key": "clicfg_c2c_sight_take_photo_prepare_enable", "value": "1" },
+        { "key": "clicfg_c2c_sight_take_photo_use_highest_resolution_enable", "value": "1" },
+        { "key": "clicfg_c2c_sight_take_photo_no_callback_timeout_ms", "value": "整数待核" }
+      ]
+    },
+    {
+      "id": "chat_camera_video",
+      "title": "聊天拍摄：视频",
+      "desc": "1080p 视频与原始录制视频",
+      "category": "chat_camera",
+      "keys": [
+        { "key": "clicfg_c2c_sight_take_video_opt_enable_1080p", "value": "1" },
+        { "key": "clicfg_c2c_sight_take_video_opt_use_original_enable", "value": "1" }
+      ]
+    },
+    {
+      "id": "scan_focus",
+      "title": "扫一扫：微距模式优化对焦",
+      "desc": "仅在微距模式下优化对焦",
+      "category": "scan",
+      "keys": [
+        { "key": "clicfg_scan_opt_focus_only_macro_mode_v1", "value": "1" }
+      ]
+    },
+    {
+      "id": "scan_camera_switch",
+      "title": "扫一扫：自动切换相机镜头",
+      "desc": "自动切换与关闭系统自动切换",
+      "category": "scan",
+      "keys": [
+        { "key": "clicfg_scan_default_camera_opt_enable_auto_switch", "value": "1" },
+        { "key": "clicfg_scan_default_camera_opt_close_sys_auto_switch", "value": "1" }
+      ]
+    },
+    {
+      "id": "voip_zoom",
+      "title": "视频通话：双指放大画面与相机变焦",
+      "desc": "双指放大与相机变焦",
+      "category": "voip",
+      "keys": [
+        { "key": "clicfg_voip_magnify_and_camera_zoom_ios", "value": "1" }
+      ]
+    },
+    {
+      "id": "voip_home_entry",
+      "title": "首页「+」通话项切换为视频通话",
+      "desc": "通话入口与菜单配置",
+      "category": "voip",
+      "keys": [
+        { "key": "VOIPCallType", "value": "1" },
+        { "key": "TopRightMenu4", "value": "XML 配置" },
+        { "key": "VoiceVOIPSwitch", "value": "2" },
+        { "key": "EnableVoiceVoipFromPlugin", "value": "1" }
+      ]
+    },
+    {
+      "id": "voip_profile",
+      "title": "通话中点击头像打开对方资料页",
+      "desc": "点击头像打开资料页",
+      "category": "voip",
+      "keys": [
+        { "key": "clicfg_voip_open_contact_profile", "value": "1" }
+      ]
+    },
+    {
+      "id": "voip_multitalk",
+      "title": "多人视频通话水平分屏",
+      "desc": "多人通话分屏、页面更新、中断恢复",
+      "category": "voip",
+      "keys": [
+        { "key": "clicfg_voip_mp_horizontal_split_ios", "value": "1" },
+        { "key": "clicfg_voip_multitalk_page_update_enable", "value": "1" },
+        { "key": "clicfg_voip_mp_interruption_recovery_ipad", "value": "1" }
+      ]
+    },
+    {
+      "id": "voip_float_card",
+      "title": "来电顶部悬浮卡的长昵称自动换行",
+      "desc": "悬浮卡长昵称换行",
+      "category": "voip",
+      "keys": [
+        { "key": "clicfg_voip_float_card_layout_wrap_ios", "value": "1" }
+      ]
+    },
+    {
+      "id": "voip_ignore",
+      "title": "全屏来电支持「忽略」",
+      "desc": "全屏来电忽略能力",
+      "category": "voip",
+      "keys": [
+        { "key": "clicfg_voip_ignore_ability_enhancement", "value": "1" },
+        { "key": "VOIPBlockIgnoreButton", "value": "0" }
+      ]
+    },
+    {
+      "id": "voip_misc",
+      "title": "通话其他优化",
+      "desc": "画面调整、铃声音量渐强、iPad 系统通话、横竖布局分界",
+      "category": "voip",
+      "keys": [
+        { "key": "clicfg_voip_non_duo_layout_menu_ios", "value": "1" },
+        { "key": "clicfg_voip_default_ringtone_fadein", "value": "1（2 秒） / 2（4 秒）" },
+        { "key": "clicfg_voip_ipad_system_call_enable", "value": "1" },
+        { "key": "clicfg_voip_video_orientation_breakpoint_ratio", "value": "浮点参数" },
+        { "key": "VOIPBlockMinimizeMode", "value": "0" },
+        { "key": "VoipUseCallKitSwitch", "value": "0" }
+      ]
+    },
+    {
+      "id": "home_voice_entry",
+      "title": "首页搜索框：长按语音入口与引导",
+      "desc": "长按语音入口、样式、引导",
+      "category": "home",
+      "keys": [
+        { "key": "clicfg_fts_search_box_long_press_ask_xiaowei_ios", "value": "1" },
+        { "key": "clicfg_global_search_voice_entry_style", "value": "3" },
+        { "key": "clicfg_global_search_voice_entry_guide_enabled", "value": "1" }
+      ]
+    },
+    {
+      "id": "home_aggregation",
+      "title": "首页聚合展示会话",
+      "desc": "会话聚合、长按入口、未读筛选、会话盒子置顶",
+      "category": "home",
+      "keys": [
+        { "key": "clicfg_main_session_aggregation_enable", "value": "1" },
+        { "key": "clicfg_main_session_aggregation_longpress", "value": "1" },
+        { "key": "clicfg_unread_aggregation_filter_enable", "value": "1" },
+        { "key": "clicfg_message_box_session_top_enable", "value": "1" }
+      ]
+    },
+    {
+      "id": "home_note_entry",
+      "title": "首页「+」菜单添加笔记入口",
+      "desc": "笔记入口及位置",
+      "category": "home",
+      "keys": [
+        { "key": "clicfg_homepage_top_righe_add_note_entry", "value": "1" },
+        { "key": "clicfg_homepage_top_righe_add_note_entry_index", "value": "整数待核" }
+      ]
+    },
+    {
+      "id": "contacts_new_page",
+      "title": "启用新版通讯录页面",
+      "desc": "新版通讯录与独立搜索联系人",
+      "category": "contacts",
+      "keys": [
+        { "key": "clicfg_use_new_contacts_vc", "value": "1" },
+        { "key": "clicfg_use_contacts_search_page", "value": "1" }
+      ]
+    },
+    {
+      "id": "contacts_remark",
+      "title": "联系人备注优化",
+      "desc": "快捷编辑备注、备注页语音输入、推荐备注提示",
+      "category": "contacts",
+      "keys": [
+        { "key": "clicfg_contact_remark_voice_input_open_switch", "value": "1" },
+        { "key": "clicfg_quick_edit_contact_remark_switch", "value": "1" },
+        { "key": "clicfg_recommend_remark_backend_prompt", "value": "1" }
+      ]
+    },
+    {
+      "id": "contacts_tag",
+      "title": "联系人标签功能优化",
+      "desc": "标签功能优化",
+      "category": "contacts",
+      "keys": [
+        { "key": "clicfg_contact_tag_optimize_open_switch", "value": "1" }
+      ]
+    },
+    {
+      "id": "chatroom_join_info",
+      "title": "群成员资料显示进群时间和方式",
+      "desc": "进群信息与邀请人信息",
+      "category": "chatroom",
+      "keys": [
+        { "key": "clicfg_chatroom_join_info_display_switch", "value": "1" },
+        { "key": "clicfg_inviter_user_all_member_can_see", "value": "1" }
+      ]
+    },
+    {
+      "id": "chatroom_at",
+      "title": "群聊新版 @ 成员选择页",
+      "desc": "@ 成员选择、最近 @ 人数、小工具入口",
+      "category": "chatroom",
+      "keys": [
+        { "key": "clicfg_chatroom_new_at_enable", "value": "1" },
+        { "key": "clicfg_chatroom_recent_at_display_count", "value": "参数配置" },
+        { "key": "clicfg_chatroom_recent_at_record_count", "value": "参数配置" },
+        { "key": "clicfg_chatroom_at_minitool_entry", "value": "1" },
+        { "key": "clicfg_chatroom_at_info_copy_enable", "value": "1" }
+      ]
+    },
+    {
+      "id": "chatroom_minitool",
+      "title": "群工具页显示小工具",
+      "desc": "群工具小工具入口",
+      "category": "chatroom",
+      "keys": [
+        { "key": "clicfg_chatroom_tool_minitool_enable", "value": "1" },
+        { "key": "clicfg_minitool_siderbar", "value": "1" },
+        { "key": "clicfg_minitool_voice_bubble", "value": "1" }
+      ]
+    },
+    {
+      "id": "chatroom_xiaowei",
+      "title": "群聊资料中显示小微分身",
+      "desc": "群聊小微分身",
+      "category": "chatroom",
+      "keys": [
+        { "key": "clicfg_chatroom_xiaowei_clone", "value": "1" }
+      ]
+    },
+    {
+      "id": "chatroom_misc",
+      "title": "群聊其他功能",
+      "desc": "群管理搜索、群备注、直播、企业互通、管理员入口",
+      "category": "chatroom",
+      "keys": [
+        { "key": "clicfg_search_chat_room_management_open_switch", "value": "1" },
+        { "key": "MMEnableChatRoomRemark", "value": "1" },
+        { "key": "WeComWatchMemberEntry", "value": "1" },
+        { "key": "ChatRoomEnableLive", "value": "1" },
+        { "key": "ShowOpenImInGroup", "value": "1" },
+        { "key": "ChatRoomAdminSwitch", "value": "1" },
+        { "key": "ChatRoomAdminMinMemberCount", "value": "参数配置" },
+        { "key": "MMForwardUpgradeChatRoomSwitch", "value": "1" }
+      ]
+    },
+    {
+      "id": "fav_multi_select",
+      "title": "聊天收藏多选发送和已选面板",
+      "desc": "收藏多选发送",
+      "category": "favorites",
+      "keys": [
+        { "key": "clicfg_fav_chat_multi_select_enable", "value": "1" }
+      ]
+    },
+    {
+      "id": "fav_note_convert",
+      "title": "长按收藏直接转为笔记",
+      "desc": "长按收藏转笔记",
+      "category": "favorites",
+      "keys": [
+        { "key": "clicfg_fav_turn_to_note_in_longclick_ios_enable", "value": "1" }
+      ]
+    },
+    {
+      "id": "fav_live_photo",
+      "title": "收藏支持实况照片",
+      "desc": "收藏实况照片",
+      "category": "favorites",
+      "keys": [
+        { "key": "clicfg_fav_live_photo_ios", "value": "1" }
+      ]
+    },
+    {
+      "id": "fav_recent_used",
+      "title": "收藏显示最近使用的内容",
+      "desc": "最近使用配置",
+      "category": "favorites",
+      "keys": [
+        { "key": "clicfg_fav_recent_used", "value": "1" },
+        { "key": "clicfg_fav_recent_used_config_x", "value": "整数待核" },
+        { "key": "clicfg_fav_recent_used_config_y", "value": "整数待核" }
+      ]
+    },
+    {
+      "id": "fav_note_types",
+      "title": "收藏笔记支持电商与新版内容类型",
+      "desc": "电商内容类型、新版内容类型及迁移",
+      "category": "favorites",
+      "keys": [
+        { "key": "clicfg_fav_note_ecommerce_types_enabled", "value": "1" },
+        { "key": "clicfg_fav_note_new_types_enabled", "value": "1" },
+        { "key": "clicfg_fav_note_new_types_db_migration_enabled", "value": "1" }
+      ]
+    },
+    {
+      "id": "fav_separate_tab",
+      "title": "收藏和笔记分为独立标签页",
+      "desc": "收藏与笔记分标签",
+      "category": "favorites",
+      "keys": [
+        { "key": "clicfg_fav_note_ios_separate_tab", "value": "1" }
+      ]
+    },
+    {
+      "id": "fav_new_multselect",
+      "title": "收藏列表新版多选样式",
+      "desc": "新版多选样式",
+      "category": "favorites",
+      "keys": [
+        { "key": "clicfg_fav_new_multselect", "value": "1" },
+        { "key": "clicfg_fav_batch_save_floatwindow_enable", "value": "1" }
+      ]
+    },
+    {
+      "id": "fav_capacity",
+      "title": "收藏容量管理入口",
+      "desc": "容量管理入口",
+      "category": "favorites",
+      "keys": [
+        { "key": "clicfg_fav_capacity_entry", "value": "1" }
+      ]
+    },
+    {
+      "id": "fav_pin_top",
+      "title": "收藏内容置顶",
+      "desc": "收藏置顶",
+      "category": "favorites",
+      "keys": [
+        { "key": "clicfg_fav_pin_top_enable", "value": "1" }
+      ]
+    },
+    {
+      "id": "fav_search",
+      "title": "收藏搜索与 AI 搜索",
+      "desc": "语音输入、AI 搜索、原生页添加 AI 搜索、问小微",
+      "category": "favorites",
+      "keys": [
+        { "key": "clicfg_fav_search_audio_input", "value": "1" },
+        { "key": "clicfg_fav_ai_search_switch", "value": "1" },
+        { "key": "clicfg_fav_add_aisearch_from_native", "value": "1" },
+        { "key": "clicfg_fav_ask_xiaowei_ios", "value": "1" }
+      ]
+    },
+    {
+      "id": "fav_note_editor",
+      "title": "收藏笔记编辑与语音",
+      "desc": "公众号文章半屏添加笔记、听写/录音最小化、语音卡片、快速打开编辑器",
+      "category": "favorites",
+      "keys": [
+        { "key": "clicfg_fav_note_add_from_mp_half_screen", "value": "1" },
+        { "key": "clicfg_fav_note_ios_dictation_minimize_window", "value": "1" },
+        { "key": "clicfg_fav_note_ios_record_minimize_window", "value": "1" },
+        { "key": "clicfg_fav_note_ios_voice_card_new", "value": "1" },
+        { "key": "clicfg_fav_note_quick_push_enable", "value": "1" }
+      ]
+    },
+    {
+      "id": "fav_offline_and_media",
+      "title": "收藏离线缓存与媒体",
+      "desc": "公众号文章离线缓存加速、原图原视频、流式播放、延迟删除",
+      "category": "favorites",
+      "keys": [
+        { "key": "clicfg_fav_fast_mp_page_enable", "value": "1" },
+        { "key": "clicfg_fav_origin_img_video_ios_enable", "value": "1" },
+        { "key": "clicfg_fav_video_streaming_enable_ios", "value": "1" },
+        { "key": "clicfg_favorites_delay_delete_enable", "value": "1" },
+        { "key": "clicfg_favorites_delay_delete_duration", "value": "参数配置" }
+      ]
+    },
+    {
+      "id": "schedule_v3",
+      "title": "聊天消息新版「设置提醒」面板",
+      "desc": "新版提醒面板",
+      "category": "schedule",
+      "keys": [
+        { "key": "clicfg_enable_schedule_v3", "value": "1" }
+      ]
+    },
+    {
+      "id": "schedule_alarm",
+      "title": "设置提醒：使用闹钟提醒我",
+      "desc": "iOS 26 起使用系统闹钟",
+      "category": "schedule",
+      "keys": [
+        { "key": "clicfg_enable_schedule_alarm", "value": "1" },
+        { "key": "clicfg_enable_schedule_repeat_alarm", "value": "1" }
+      ]
+    },
+    {
+      "id": "schedule_manage",
+      "title": "提醒管理页显示「新建提醒」",
+      "desc": "新建提醒入口",
+      "category": "schedule",
+      "keys": [
+        { "key": "clicfg_enable_schedule_new", "value": "1" }
+      ]
+    },
+    {
+      "id": "schedule_edit_repeat",
+      "title": "编辑已创建的微信提醒与重复提醒",
+      "desc": "编辑提醒、设置重复提醒、推荐日期",
+      "category": "schedule",
+      "keys": [
+        { "key": "clicfg_enable_schedule_edit", "value": "1" },
+        { "key": "clicfg_enable_schedule_repeat", "value": "1" },
+        { "key": "clicfg_enable_schedule_biz_recommend_date", "value": "1" }
+      ]
+    },
+    {
+      "id": "schedule_miniapp",
+      "title": "小程序菜单显示「添加到提醒」",
+      "desc": "小程序添加到提醒",
+      "category": "schedule",
+      "keys": [
+        { "key": "clicfg_schedule_wa", "value": "1" },
+        { "key": "clicfg_schedule_min_time_interval", "value": "整数待核" },
+        { "key": "clicfg_schedule_recommend_time_timeout", "value": "浮点参数" }
+      ]
+    },
+    {
+      "id": "moments_hdr",
+      "title": "朋友圈导出与播放 HDR 视频",
+      "desc": "HDR 视频导出与播放",
+      "category": "moments",
+      "keys": [
+        { "key": "clicfg_moments_can_export_hdr_videos", "value": "1" },
+        { "key": "clicfg_moments_can_play_hdr_videos", "value": "1" }
+      ]
+    },
+    {
+      "id": "moments_publish_progress",
+      "title": "朋友圈显示发布进度条",
+      "desc": "发布进度条",
+      "category": "moments",
+      "keys": [
+        { "key": "clicfg_moments_publish_progress_enable", "value": "1" }
+      ]
+    },
+    {
+      "id": "moments_ai_cover",
+      "title": "朋友圈 AI 封面",
+      "desc": "AI 封面",
+      "category": "moments",
+      "keys": [
+        { "key": "clicfg_moments_ai_cover_enabled", "value": "1" }
+      ]
+    },
+    {
+      "id": "moments_like_easter_egg",
+      "title": "朋友圈点赞彩蛋",
+      "desc": "相册、撒花、浏览、发布点赞彩蛋",
+      "category": "moments",
+      "keys": [
+        { "key": "clicfg_moments_like_easter_egg_album_enabled_2026", "value": "1" },
+        { "key": "clicfg_moments_like_easter_egg_confetti_enabled_2026", "value": "1" },
+        { "key": "clicfg_moments_like_easter_egg_browse_enabled_2026", "value": "1" },
+        { "key": "clicfg_moments_like_easter_egg_post_enabled_2026", "value": "1" }
+      ]
+    },
+    {
+      "id": "moments_video_queue",
+      "title": "朋友圈视频使用独立处理队列",
+      "desc": "独立处理队列",
+      "category": "moments",
+      "keys": [
+        { "key": "clicfg_moments_video_independent_queue_enabled", "value": "1" }
+      ]
+    },
+    {
+      "id": "moments_live_photo",
+      "title": "朋友圈实况照片",
+      "desc": "自动播放、播放、发布、保存、静音菜单",
+      "category": "moments",
+      "keys": [
+        { "key": "clicfg_moments_live_photo_can_auto_play_live_photos", "value": "1" },
+        { "key": "clicfg_moments_live_photo_can_play_live_photos", "value": "1" },
+        { "key": "clicfg_moments_live_photo_can_post_live_photos", "value": "1" },
+        { "key": "clicfg_moments_live_photo_can_save_live_photos", "value": "1" },
+        { "key": "clicfg_moments_live_photo_shows_muted_menu", "value": "1" }
+      ]
+    },
+    {
+      "id": "moments_player_zoom",
+      "title": "朋友圈视频播放时支持缩放",
+      "desc": "视频播放缩放",
+      "category": "moments",
+      "keys": [
+        { "key": "clicfg_moments_player_zoom_enabled", "value": "1" }
+      ]
+    },
+    {
+      "id": "moments_dark_menu",
+      "title": "朋友圈深色长按菜单",
+      "desc": "深色长按菜单",
+      "category": "moments",
+      "keys": [
+        { "key": "clicfg_ios_sns_dark_long_press_menu", "value": "1" }
+      ]
+    },
+    {
+      "id": "moments_album_entrance",
+      "title": "朋友圈新版原生相册入口",
+      "desc": "原生相册入口与新版相册图片预览",
+      "category": "moments",
+      "keys": [
+        { "key": "clicfg_ios_sns_native_album_v2_entrance", "value": "1" },
+        { "key": "clicfg_moments_new_album_and_new_preview", "value": "1" }
+      ]
+    },
+    {
+      "id": "moments_search",
+      "title": "朋友圈原生搜索入口",
+      "desc": "原生搜索与个人主页搜索",
+      "category": "moments",
+      "keys": [
+        { "key": "clicfg_ios_sns_native_search_entrance", "value": "1" },
+        { "key": "clicfg_ios_sns_user_page_search_entrance", "value": "1" }
+      ]
+    },
+    {
+      "id": "moments_text_select",
+      "title": "朋友圈双击按语义/整段选中文字",
+      "desc": "双击选词与选段",
+      "category": "moments",
+      "keys": [
+        { "key": "clicfg_timeline_enable_double_tap_natural_language_selection", "value": "1" },
+        { "key": "clicfg_timeline_enable_double_tap_paragraph_selection", "value": "1" }
+      ]
+    },
+    {
+      "id": "moments_mute_tips",
+      "title": "朋友圈新消息免打扰提示",
+      "desc": "免打扰提示",
+      "category": "moments",
+      "keys": [
+        { "key": "clicfg_moments_new_message_mute_tips_enabled", "value": "1" }
+      ]
+    },
+    {
+      "id": "status_notify_users",
+      "title": "设置状态时指定要提醒的朋友",
+      "desc": "「我也设个状态」提醒与指定提醒对象",
+      "category": "status",
+      "keys": [
+        { "key": "clicfg_status_metoo_notify_ios", "value": "1" },
+        { "key": "clicfg_textstate_ios_enable_notified_users", "value": "1" },
+        { "key": "clicfg_textstate_notify_user_browse_enable", "value": "1" }
+      ]
+    },
+    {
+      "id": "status_square_publish",
+      "title": "状态广场发布入口",
+      "desc": "导航栏发布入口与新版发布入口",
+      "category": "status",
+      "keys": [
+        { "key": "clicfg_textstate_ios_square_navigation_publish_entry", "value": "1" },
+        { "key": "clicfg_textstate_ios_square_publish_entry_redesign", "value": "1" }
+      ]
+    },
+    {
+      "id": "status_history_detail",
+      "title": "提前加载历史状态详情",
+      "desc": "预取与本地缓存",
+      "category": "status",
+      "keys": [
+        { "key": "clicfg_status_history_detail_prefetch", "value": "1" },
+        { "key": "clicfg_status_history_detail_use_cache", "value": "1" }
+      ]
+    },
+    {
+      "id": "status_card_mute",
+      "title": "状态卡片显示静音按钮",
+      "desc": "静音按钮",
+      "category": "status",
+      "keys": [
+        { "key": "clicfg_status_enable_card_mute", "value": "1" }
+      ]
+    },
+    {
+      "id": "status_modify",
+      "title": "允许修改已发布的状态",
+      "desc": "修改已发布状态",
+      "category": "status",
+      "keys": [
+        { "key": "clicfg_status_enable_modify", "value": "1" }
+      ]
+    },
+    {
+      "id": "status_icon_style",
+      "title": "新版微信状态图标",
+      "desc": "状态图标升级",
+      "category": "status",
+      "keys": [
+        { "key": "clicfg_status_icon_style_upgrade", "value": "1" }
+      ]
+    },
+    {
+      "id": "status_post_entry",
+      "title": "状态卡片弹窗显示发布入口",
+      "desc": "卡片弹窗发布入口",
+      "category": "status",
+      "keys": [
+        { "key": "clicfg_status_show_post_entry_on_card_dialog", "value": "1" }
+      ]
+    },
+    {
+      "id": "status_donotdisturb",
+      "title": "状态免打扰模式",
+      "desc": "免打扰模式",
+      "category": "status",
+      "keys": [
+        { "key": "clicfg_textstate_donotdisturb_mode", "value": "1" }
+      ]
+    },
+    {
+      "id": "status_text_only",
+      "title": "发布纯文字状态",
+      "desc": "纯文字状态",
+      "category": "status",
+      "keys": [
+        { "key": "clicfg_textstate_ios_enable_text_only_status_publish", "value": "1" }
+      ]
+    },
+    {
+      "id": "status_multiple",
+      "title": "连续浏览与发布多条状态",
+      "desc": "连续浏览、发布多条",
+      "category": "status",
+      "keys": [
+        { "key": "clicfg_textstate_multiple_browse_enable", "value": "1" },
+        { "key": "clicfg_textstate_multiple_publish_enable", "value": "1" }
+      ]
+    },
+    {
+      "id": "status_publish_style",
+      "title": "新版状态发布样式与最近使用",
+      "desc": "新版发布样式、显示最近使用",
+      "category": "status",
+      "keys": [
+        { "key": "clicfg_textstate_publish_new_style", "value": "1" },
+        { "key": "clicfg_textstate_publish_show_recent_use", "value": "1" }
+      ]
+    },
+    {
+      "id": "status_view_count",
+      "title": "状态显示浏览过的朋友人数",
+      "desc": "浏览人数显示",
+      "category": "status",
+      "keys": [
+        { "key": "clicfg_textstate_ios_n_friends_view_count", "value": "1" }
+      ]
+    },
+    {
+      "id": "status_mark_read",
+      "title": "下拉个人资料页后将状态标为已读",
+      "desc": "下拉标为已读",
+      "category": "status",
+      "keys": [
+        { "key": "clicfg_status_profile_mark_read_after_pull_down", "value": "1" }
+      ]
+    },
+    {
+      "id": "search_global_native_guide",
+      "title": "全局搜索新版原生引导页",
+      "desc": "新版原生引导页",
+      "category": "search",
+      "keys": [
+        { "key": "clicfg_global_search_native_teach_v2", "value": "1" }
+      ]
+    },
+    {
+      "id": "search_image_msg",
+      "title": "首页搜索聊天中的图片消息",
+      "desc": "图片消息搜索与最大查询数",
+      "category": "search",
+      "keys": [
+        { "key": "clicfg_ios_fts_home_image_msg_search_enabled", "value": "1" },
+        { "key": "clicfg_ios_fts_home_image_msg_search_max_count", "value": "参数配置" }
+      ]
+    },
+    {
+      "id": "search_feature_revamp",
+      "title": "搜索结果功能分区改版",
+      "desc": "功能分区、合并公众号分区",
+      "category": "search",
+      "keys": [
+        { "key": "clicfg_ios_fts_feature_revamp_enabled", "value": "1" },
+        { "key": "clicfg_ios_fts_biz_merge_section_enabled", "value": "1" }
+      ]
+    },
+    {
+      "id": "search_weclaw",
+      "title": "搜索 WeClaw 机器人消息",
+      "desc": "WeClaw 消息搜索",
+      "category": "search",
+      "keys": [
+        { "key": "clicfg_ios_fts_weclaw_msg_search_enabled", "value": "1" }
+      ]
+    },
+    {
+      "id": "search_multi_msg_detail",
+      "title": "搜索结果展开多条消息详情",
+      "desc": "多条消息详情展开",
+      "category": "search",
+      "keys": [
+        { "key": "clicfg_ios_fts_enable_multi_msg_show_details", "value": "1" }
+      ]
+    },
+    {
+      "id": "search_hot",
+      "title": "全局搜索显示热搜",
+      "desc": "热搜显示",
+      "category": "search",
+      "keys": [
+        { "key": "clicfg_ios_global_search_hot_search_enable", "value": "1" }
+      ]
+    },
+    {
+      "id": "search_voice_v3",
+      "title": "新版语音搜索",
+      "desc": "本地搜索、搜索框置顶",
+      "category": "search",
+      "keys": [
+        { "key": "clicfg_ios_global_search_new_voice_v3_can_local_search", "value": "1" },
+        { "key": "clicfg_ios_global_search_new_voice_v3_search_bar_top", "value": "1" }
+      ]
+    },
+    {
+      "id": "search_ai",
+      "title": "全局搜索 AI 搜索",
+      "desc": "AI 搜索展示、输入框样式、位置",
+      "category": "search",
+      "keys": [
+        { "key": "clicfg_ios_global_search_show_ai_search", "value": "1" },
+        { "key": "clicfg_ios_global_search_use_ai_search_input", "value": "整数待核" },
+        { "key": "clicfg_ios_global_search_use_ai_search_style", "value": "整数待核" },
+        { "key": "clicfg_ios_global_search_use_ai_search_top", "value": "整数待核" }
+      ]
+    },
+    {
+      "id": "search_list_icon",
+      "title": "全局搜索结果显示列表图标",
+      "desc": "列表图标",
+      "category": "search",
+      "keys": [
+        { "key": "clicfg_ios_global_search_show_list_icon", "value": "1" }
+      ]
+    },
+    {
+      "id": "search_timeline_result",
+      "title": "全局搜索显示朋友圈结果",
+      "desc": "朋友圈结果展示",
+      "category": "search",
+      "keys": [
+        { "key": "clicfg_ios_global_search_show_timeline_result", "value": "1" }
+      ]
+    },
+    {
+      "id": "search_by_image",
+      "title": "全局搜索支持以图搜图",
+      "desc": "以图搜图",
+      "category": "search",
+      "keys": [
+        { "key": "clicfg_ios_global_search_use_img_search", "value": "1" }
+      ]
+    },
+    {
+      "id": "search_local_aihistory",
+      "title": "本地搜索 AI 历史记录",
+      "desc": "AI 历史记录本地搜索",
+      "category": "search",
+      "keys": [
+        { "key": "clicfg_ios_local_search_aihistory_enabled", "value": "1" }
+      ]
+    },
+    {
+      "id": "search_local_setting",
+      "title": "本地搜索微信设置项",
+      "desc": "设置项本地搜索",
+      "category": "search",
+      "keys": [
+        { "key": "clicfg_ios_local_search_setting_enabled", "value": "1" }
+      ]
+    },
+    {
+      "id": "search_local_weshop",
+      "title": "本地搜索微信小店",
+      "desc": "小店本地搜索",
+      "category": "search",
+      "keys": [
+        { "key": "clicfg_ios_local_search_weshop_enabled", "value": "1" }
+      ]
+    },
+    {
+      "id": "search_web_duo",
+      "title": "搜索页新版 Duo 样式",
+      "desc": "Duo 新样式",
+      "category": "search",
+      "keys": [
+        { "key": "clicfg_ios_websearch_duo_new_style", "value": "1" }
+      ]
+    },
+    {
+      "id": "search_teach_flutter",
+      "title": "搜索引导页使用 Flutter 界面",
+      "desc": "Flutter 引导页",
+      "category": "search",
+      "keys": [
+        { "key": "clicfg_ios_websearch_teach_flutter", "value": "1" }
+      ]
+    },
+    {
+      "id": "search_cancel_button",
+      "title": "网页搜索始终显示取消按钮",
+      "desc": "取消按钮常显",
+      "category": "search",
+      "keys": [
+        { "key": "clicfg_ios_websearch_always_show_cancel_button", "value": "1" }
+      ]
+    },
+    {
+      "id": "search_web_translate",
+      "title": "网页中选中文字后翻译",
+      "desc": "选中文字翻译",
+      "category": "search",
+      "keys": [
+        { "key": "clicfg_ios_webview_select_text_translate", "value": "1" }
+      ]
+    },
+    {
+      "id": "search_new_voice_input",
+      "title": "搜索页新版语音输入",
+      "desc": "新版语音输入与绿色麦克风",
+      "category": "search",
+      "keys": [
+        { "key": "clicfg_search_use_new_voice_input", "value": "1" },
+        { "key": "clicfg_search_green_mic_ios", "value": "1" }
+      ]
+    },
+    {
+      "id": "search_comment_emoji",
+      "title": "搜索评论时自动加载表情",
+      "desc": "评论表情自动加载",
+      "category": "search",
+      "keys": [
+        { "key": "clicfg_search_comment_use_auto_load_emojis_ios", "value": "1" }
+      ]
+    },
+    {
+      "id": "search_taskbar_sticky",
+      "title": "下拉任务栏的搜索框吸顶",
+      "desc": "任务栏搜索框吸顶",
+      "category": "search",
+      "keys": [
+        { "key": "clicfg_fts_taskbar_desktop_search_sticky_ios", "value": "1" }
+      ]
+    },
+    {
+      "id": "search_xiaowei_guide",
+      "title": "搜索页显示小微引导词",
+      "desc": "小微引导词与忽略缓存有效期",
+      "category": "search",
+      "keys": [
+        { "key": "clicfg_fts_xiaowei_guide_word_enabled_ios", "value": "1" },
+        { "key": "clicfg_fts_xiaowei_guide_word_skip_cache_ttl_ios", "value": "1" }
+      ]
+    },
+    {
+      "id": "search_fast_index",
+      "title": "本地搜索快速建索引与内存缓存",
+      "desc": "快速建索引、内存缓存、群聊排序",
+      "category": "search",
+      "keys": [
+        { "key": "EnableFtsFastIndexing", "value": "1" },
+        { "key": "EnableFtsMsgMemSearch", "value": "1" },
+        { "key": "fts_grouporder_silent", "value": "1" },
+        { "key": "fts_grouporder_unreadcount", "value": "1" }
+      ]
+    },
+    {
+      "id": "search_misc",
+      "title": "搜索其他优化",
+      "desc": "热榜最近搜索、输入页返回/取消、评论表情",
+      "category": "search",
+      "keys": [
+        { "key": "clicfg_recently_search_switch_ios", "value": "1" },
+        { "key": "clicfg_websearch_input_back_btn", "value": "1" },
+        { "key": "clicfg_websearch_input_cancel_btn", "value": "1" }
+      ]
+    },
+    {
+      "id": "voice_trans_emoji",
+      "title": "语音转文字时联动推荐表情",
+      "desc": "推荐表情",
+      "category": "voice",
+      "keys": [
+        { "key": "clicfg_voice_trans_emoji_recommend", "value": "1" },
+        { "key": "clicfg_voice_trans_server_emoji_recommend", "value": "1" }
+      ]
+    },
+    {
+      "id": "voice_trans_at",
+      "title": "语音转文字输入时支持 @ 成员",
+      "desc": "@ 成员",
+      "category": "voice",
+      "keys": [
+        { "key": "clicfg_voice_trans_at_user", "value": "1" }
+      ]
+    },
+    {
+      "id": "voice_trans_keyboard",
+      "title": "语音转文字时键盘上方只显示麦克风",
+      "desc": "只显示麦克风",
+      "category": "voice",
+      "keys": [
+        { "key": "clicfg_voice_trans_keyboard_up_only_mic_enabled", "value": "1" }
+      ]
+    },
+    {
+      "id": "voice_trans_guide_once",
+      "title": "语音转文字长按引导的隐藏提示只显示一次",
+      "desc": "隐藏提示仅一次",
+      "category": "voice",
+      "keys": [
+        { "key": "clicfg_voice_trans_press_guide_hide_sheet_show_once", "value": "1" }
+      ]
+    },
+    {
+      "id": "voice_trans_xiaowei",
+      "title": "语音转文字时使用小微",
+      "desc": "小微建议",
+      "category": "voice",
+      "keys": [
+        { "key": "clicfg_voice_trans_xiaowei", "value": "1" },
+        { "key": "clicfg_voice_trans_xiaowei_sug", "value": "1" }
+      ]
+    },
+    {
+      "id": "voice_trans_tail_diff",
+      "title": "语音输入尾部文字差异处理",
+      "desc": "显示选区与同步处理",
+      "category": "voice",
+      "keys": [
+        { "key": "clicfg_voice_trans_tail_diff_show_selection", "value": "1" },
+        { "key": "clicfg_voice_trans_tail_diff_simultaneous", "value": "1" }
+      ]
+    },
+    {
+      "id": "voice_trans_prewarm",
+      "title": "语音转文字麦克风预热",
+      "desc": "预热延迟与级别",
+      "category": "voice",
+      "keys": [
+        { "key": "clicfg_voice_trans_mic_prewarm_delay_ms", "value": "整数待核" },
+        { "key": "clicfg_voice_trans_mic_prewarm_level", "value": "整数待核" }
+      ]
+    },
+    {
+      "id": "voice_quick_reply",
+      "title": "语音快捷回复批量与历史消息",
+      "desc": "每批消息数与历史消息数",
+      "category": "voice",
+      "keys": [
+        { "key": "clicfg_voice_trans_quick_reply_batch_message_count", "value": "整数待核" },
+        { "key": "clicfg_voice_trans_quick_reply_lookback_message_count", "value": "整数待核" }
+      ]
+    },
+    {
+      "id": "voice_chat_ui",
+      "title": "新版聊天语音转文字界面",
+      "desc": "新版界面与圆角样式",
+      "category": "voice",
+      "keys": [
+        { "key": "clicfg_chat_voice_trans_newstyle", "value": "1" },
+        { "key": "clicfg_voice_input_round_style", "value": "1" }
+      ]
+    },
+    {
+      "id": "voice_record_button",
+      "title": "语音录制按钮边框",
+      "desc": "新版边框与隐藏边框",
+      "category": "voice",
+      "keys": [
+        { "key": "clicfg_voice_record_button_border_v2", "value": "1" },
+        { "key": "clicfg_voice_record_button_border_disabled", "value": "1" }
+      ]
+    },
+    {
+      "id": "voice_auto_translate",
+      "title": "手动转文字后自动转写后续语音",
+      "desc": "自动转写后续收到的语音",
+      "category": "voice",
+      "keys": [
+        { "key": "clicfg_voice_msg_session_auto_translate", "value": "1" }
+      ]
+    },
+    {
+      "id": "voice_translate_entry",
+      "title": "语音消息转文字后显示翻译入口",
+      "desc": "翻译入口",
+      "category": "voice",
+      "keys": [
+        { "key": "clicfg_voicetrans_translate_entry", "value": "1" }
+      ]
+    },
+    {
+      "id": "chat_translate_entry",
+      "title": "聊天消息始终显示翻译入口",
+      "desc": "始终显示翻译入口",
+      "category": "message",
+      "keys": [
+        { "key": "clicfg_chat_show_translate_entry", "value": "1" },
+        { "key": "TranslateMsgOff", "value": "0" },
+        { "key": "TranslateSnsOff", "value": "0" },
+        { "key": "EnableNewOCRTranslation", "value": "1" }
+      ]
+    },
+    {
+      "id": "chat_speak_msg",
+      "title": "聊天消息朗读",
+      "desc": "朗读入口、设置页选项、iLink TTS",
+      "category": "voice",
+      "keys": [
+        { "key": "clicfg_chat_speak_msg_open", "value": "1" },
+        { "key": "clicfg_speak_text_setting_open", "value": "1" },
+        { "key": "clicfg_chat_speak_msg_ilink_tts", "value": "1" }
+      ]
+    },
+    {
+      "id": "chat_dictation",
+      "title": "聊天输入区的听写功能",
+      "desc": "听写附件、语音指令",
+      "category": "voice",
+      "keys": [
+        { "key": "clicfg_chat_dictation_attachment_enabled", "value": "1" },
+        { "key": "clicfg_chat_dictation_command", "value": "1" }
+      ]
+    },
+    {
+      "id": "chat_dictation_icon",
+      "title": "聊天听写图标显示",
+      "desc": "粘贴后保留、输入面板保留、未激活显示、操作引导",
+      "category": "voice",
+      "keys": [
+        { "key": "clicfg_chat_dictation_keep_icon_after_paste", "value": "1" },
+        { "key": "clicfg_dictation_icon_keep_on_input_panel_ios", "value": "1" },
+        { "key": "clicfg_chat_dictation_show_icon_when_inactive", "value": "1" },
+        { "key": "clicfg_chat_dictation_inactive_education_enabled", "value": "1" }
+      ]
+    },
+    {
+      "id": "chat_dictation_offline",
+      "title": "聊天听写离线识别",
+      "desc": "离线回退、并行离线识别",
+      "category": "voice",
+      "keys": [
+        { "key": "clicfg_chat_dictation_offline_fallback", "value": "1" },
+        { "key": "clicfg_chat_dictation_offline_shadow", "value": "1" }
+      ]
+    },
+    {
+      "id": "chat_dictation_params",
+      "title": "聊天听写参数",
+      "desc": "上下文窗口、双路缓冲、异步处理",
+      "category": "voice",
+      "keys": [
+        { "key": "clicfg_chat_dictation_context_window_seconds", "value": "参数配置" },
+        { "key": "clicfg_chat_dictation_dual_link_buffer_n", "value": "参数配置" },
+        { "key": "clicfg_chat_dictation_raw_context_async_opt", "value": "1" }
+      ]
+    },
+    {
+      "id": "voice_dialect",
+      "title": "聊天语音方言预判与识别",
+      "desc": "方言预检、发送前预判、听写/按住说话/上滑识别方言",
+      "category": "voice",
+      "keys": [
+        { "key": "clicfg_chatting_voice_dialect_precheck", "value": "1" },
+        { "key": "clicfg_chatting_voice_dialect_precheck_dispatch", "value": "1" },
+        { "key": "clicfg_chatting_voice_dialect_send_precheck", "value": "1" },
+        { "key": "clicfg_dialect_chat_dictation_recognize", "value": "1" },
+        { "key": "clicfg_dialect_chat_press_recognize", "value": "1" },
+        { "key": "clicfg_dialect_chat_swipe_up_recognize", "value": "1" }
+      ]
+    },
+    {
+      "id": "voice_dialect_guide",
+      "title": "方言引导模式与文案",
+      "desc": "听写、按住说话、上滑转文字的方言引导",
+      "category": "voice",
+      "keys": [
+        { "key": "clicfg_dialect_chat_dictation_guide", "value": "参数配置" },
+        { "key": "clicfg_dialect_chat_press_guide_dialect_wording", "value": "参数配置" },
+        { "key": "clicfg_dialect_chat_swipe_up_guide_dialect_wording", "value": "参数配置" }
+      ]
+    },
+    {
+      "id": "voice_dialect_tips",
+      "title": "隐藏方言识别反馈与提示文案",
+      "desc": "隐藏反馈提示与快速转文字提示",
+      "category": "voice",
+      "keys": [
+        { "key": "clicfg_dialect_chat_feedback_tip_disable", "value": "1" },
+        { "key": "clicfg_dialect_chat_quick_trans_tip_wording_disable", "value": "1" }
+      ]
+    },
+    {
+      "id": "voice_chat_feedback",
+      "title": "聊天语音转文字结果反馈",
+      "desc": "转文字结果反馈",
+      "category": "voice",
+      "keys": [
+        { "key": "clicfg_chatting_voice_trans_feedback", "value": "1" }
+      ]
+    },
+    {
+      "id": "voice_input_realtime",
+      "title": "录音时实时转文字与降噪",
+      "desc": "实时转文字、其他语言环境菜单、降噪",
+      "category": "voice",
+      "keys": [
+        { "key": "VoiceInputTransInRealTime", "value": "1" },
+        { "key": "VoiceTransInOtherLanguageSwitch", "value": "1" },
+        { "key": "VoiceNoiseSuppression", "value": "1" },
+        { "key": "DisableClawBotVoiceInput", "value": "0" },
+        { "key": "WXKBCommunicateSwitch", "value": "1" }
+      ]
+    },
+    {
+      "id": "emoticon_search",
+      "title": "表情搜索优化",
+      "desc": "半屏容器、自动弹出键盘、小微入口",
+      "category": "emoticon",
+      "keys": [
+        { "key": "clicfg_ios_emoticon_search_liteapp_native_container", "value": "1" },
+        { "key": "clicfg_emoticon_search_should_auto_show_keyboard", "value": "1" },
+        { "key": "clicfg_emoticon_recommend_xiaowei", "value": "1" }
+      ]
+    },
+    {
+      "id": "emoticon_store",
+      "title": "新版表情商店首页",
+      "desc": "新版商店首页",
+      "category": "emoticon",
+      "keys": [
+        { "key": "clicfg_emoticon_store_new_homepage", "value": "1" }
+      ]
+    },
+    {
+      "id": "emoticon_manage",
+      "title": "表情管理优化",
+      "desc": "批量编辑、原创标识、展示自己发布的表情、重新排序",
+      "category": "emoticon",
+      "keys": [
+        { "key": "clicfg_emoticon_multi_edit", "value": "1" },
+        { "key": "clicfg_emoticon_original_label", "value": "1" },
+        { "key": "clicfg_emoticon_manage_show_posted", "value": "1" },
+        { "key": "clicfg_new_emoticon_custom_manage_resort", "value": "1" }
+      ]
+    },
+    {
+      "id": "emoticon_hot_data",
+      "title": "表情热门数据",
+      "desc": "热门数据",
+      "category": "emoticon",
+      "keys": [
+        { "key": "clicfg_emoji_hot_data_enabled", "value": "1" }
+      ]
+    },
+    {
+      "id": "emoticon_board_tab",
+      "title": "表情面板的推荐标签页配置",
+      "desc": "推荐标签页配置",
+      "category": "emoticon",
+      "keys": [
+        { "key": "clicfg_emoticon_board_recommend_tab", "value": "参数配置" }
+      ]
+    },
+    {
+      "id": "emoticon_remove_bg",
+      "title": "表情编辑器移除背景",
+      "desc": "表情移除背景",
+      "category": "emoticon",
+      "keys": [
+        { "key": "clicfg_emoticon_edit_remove_background", "value": "1" }
+      ]
+    },
+    {
+      "id": "emoticon_ocr_search",
+      "title": "长按图片本地识别文字与表情搜索联动",
+      "desc": "本地 OCR、表情消息搜索、朋友圈与聊天联动",
+      "category": "emoticon",
+      "keys": [
+        { "key": "clicfg_enable_local_ocr_for_longpress_image_ios", "value": "1" },
+        { "key": "clicfg_ios_enable_emoji_vertical_search_and_full_search", "value": "1" },
+        { "key": "clicfg_enable_moments_chat_emoji_search_sync", "value": "1" }
+      ]
+    },
+    {
+      "id": "emoticon_camera",
+      "title": "表情相机入口与跟拍功能",
+      "desc": "表情相机入口、春节挂件、设计师表情",
+      "category": "emoticon",
+      "keys": [
+        { "key": "ShowEmoticonCameraEntrance", "value": "3" },
+        { "key": "EmotionSpringFestivalPendantSwitch", "value": "1" },
+        { "key": "ShowDesignerEmoji", "value": "1" }
+      ]
+    },
+    {
+      "id": "xiaowei_chat_entries",
+      "title": "聊天中的「问小微」入口",
+      "desc": "输入框、+ 面板、带下划线内容打开问小微",
+      "category": "xiaowei",
+      "keys": [
+        { "key": "clicfg_ask_xiaowei_chat_input_box_ios", "value": "1" },
+        { "key": "clicfg_ask_xiaowei_chat_add_panel_ios", "value": "1" },
+        { "key": "clicfg_ask_xiaowei_chat_all_underline_ios", "value": "1" }
+      ]
+    },
+    {
+      "id": "xiaowei_invite_banner",
+      "title": "iOS 小微好友邀请横幅",
+      "desc": "邀请横幅",
+      "category": "xiaowei",
+      "keys": [
+        { "key": "clicfg_ask_xiaowei_invite_banner_ios", "value": "待确认" },
+        { "key": "clicfg_ask_xiaowei_invite_banner_android", "value": "其他平台" },
+        { "key": "clicfg_ask_xiaowei_invite_banner_ohos", "value": "其他平台" }
+      ]
+    },
+    {
+      "id": "xiaowei_message_entries",
+      "title": "消息长按菜单「问小微」",
+      "desc": "图片/视频号消息菜单问小微、置末、复用图片信息",
+      "category": "xiaowei",
+      "keys": [
+        { "key": "clicfg_enable_ask_xiaowei_image", "value": "1" },
+        { "key": "clicfg_enable_ask_xiaowei_finder", "value": "1" },
+        { "key": "clicfg_enable_ask_xiaowei_menu_pin_end", "value": "1" },
+        { "key": "clicfg_recv_image_copy_ask_xiaowei_ios", "value": "1" }
+      ]
+    },
+    {
+      "id": "xiaowei_photo_preview",
+      "title": "图片预览延迟显示小微按钮",
+      "desc": "延迟显示与方向校正",
+      "category": "xiaowei",
+      "keys": [
+        { "key": "clicfg_ai_photo_preview_xiaowei_button_delay", "value": "1" },
+        { "key": "clicfg_ai_photo_opt", "value": "1" },
+        { "key": "clicfg_ai_photo_preview_xiaowei", "value": "整数待核" },
+        { "key": "clicfg_ai_photo_preview_xiaowei_for_xiaowei", "value": "整数待核" }
+      ]
+    },
+    {
+      "id": "xiaowei_moments_viewer",
+      "title": "朋友圈图片浏览页的「问小微」入口",
+      "desc": "浏览页问小微",
+      "category": "xiaowei",
+      "keys": [
+        { "key": "clicfg_sns_ask_xiaowei_image_viewer_ios", "value": "1" }
+      ]
+    },
+    {
+      "id": "xiaowei_task",
+      "title": "小微任务入口",
+      "desc": "任务入口",
+      "category": "xiaowei",
+      "keys": [
+        { "key": "clicfg_enable_xiaowei_task", "value": "1" }
+      ]
+    },
+    {
+      "id": "xiaowei_reddot",
+      "title": "小微召回消息显示红点",
+      "desc": "召回消息红点",
+      "category": "xiaowei",
+      "keys": [
+        { "key": "clicfg_wx_chatbot_recall_push_with_reddot", "value": "1" }
+      ]
+    },
+    {
+      "id": "xiaowei_misc",
+      "title": "小微其他入口",
+      "desc": "聊天信息页、星标联系人资料页、收藏提示与横幅、截图入口",
+      "category": "xiaowei",
+      "keys": [
+        { "key": "clicfg_wx_chatbot_chat_info_page_ask_enable", "value": "1" },
+        { "key": "clicfg_wx_chatbot_contact_profile_star_ask_enable", "value": "1" },
+        { "key": "clicfg_wx_chatbot_fav_added_toast_ask_enable", "value": "1" },
+        { "key": "clicfg_wx_chatbot_fav_page_banner_ask_enable", "value": "1" },
+        { "key": "clicfg_screenshot_ask_xiaowei_config", "value": "1" }
+      ]
+    },
+    {
+      "id": "xiaowei_chatbot_features",
+      "title": "小微会话与功能",
+      "desc": "引用消息、TTS 朗读、快捷指令、多选、无气泡样式等",
+      "category": "xiaowei",
+      "keys": [
+        { "key": "clicfg_cbt_refer_support_ios", "value": "1" },
+        { "key": "clicfg_cbt_tts_completion_read_enable", "value": "待确认" },
+        { "key": "clicfg_cbt_tts_longpress_read_enable", "value": "待确认" },
+        { "key": "clicfg_cbt_tts_new_icon_enable", "value": "待确认" },
+        { "key": "clicfg_cbt_tts_play_anim_enable", "value": "待确认" },
+        { "key": "clicfg_cbt_instruction_shortcut_enable", "value": "待确认" },
+        { "key": "clicfg_cbt_instruction_shortcut_keep_after_uplink_enable", "value": "待确认" },
+        { "key": "clicfg_cbt_multi_select_batch_enable", "value": "待确认" },
+        { "key": "clicfg_cbt_no_bubble_enable", "value": "待确认" },
+        { "key": "clicfg_cbt_forward_ask_xiaowei", "value": "待确认" },
+        { "key": "clicfg_cbt_forward_ask_xiaowei_with_sug", "value": "待确认" },
+        { "key": "clicfg_cbt_active_ask_mute_enable", "value": "待确认" }
+      ]
+    },
+    {
+      "id": "note_markdown",
+      "title": "笔记解析 Markdown 表格和代码块",
+      "desc": "Markdown 解析",
+      "category": "note",
+      "keys": [
+        { "key": "clicfg_wenote_markdown_parse_table_code", "value": "待确认" }
+      ]
+    },
+    {
+      "id": "note_direct_convert",
+      "title": "从朋友圈或聊天直接转换分享的笔记",
+      "desc": "直接转换分享笔记",
+      "category": "note",
+      "keys": [
+        { "key": "clicfg_wenote_direct_convert_from_sns_and_c2c_ios", "value": "1" }
+      ]
+    },
+    {
+      "id": "note_dictation_speaker",
+      "title": "笔记听写区分说话人",
+      "desc": "区分说话人",
+      "category": "note",
+      "keys": [
+        { "key": "clicfg_wenote_editor_distinguish_speaker_on_dictation_enable", "value": "1" }
+      ]
+    },
+    {
+      "id": "note_paste_parse",
+      "title": "笔记解析粘贴内容",
+      "desc": "粘贴内容解析与粘贴文件",
+      "category": "note",
+      "keys": [
+        { "key": "clicfg_wenote_enable_pasteboard_parse", "value": "1" },
+        { "key": "clicfg_wenote_native_paste_file_enable", "value": "1" },
+        { "key": "clicfg_wenote_paste_file_enable", "value": "1" }
+      ]
+    },
+    {
+      "id": "note_orderlist",
+      "title": "笔记新版有序列表",
+      "desc": "新版有序列表",
+      "category": "note",
+      "keys": [
+        { "key": "clicfg_wenote_new_orderlist_enable", "value": "1" }
+      ]
+    },
+    {
+      "id": "note_share_image",
+      "title": "笔记新版分享长图",
+      "desc": "Flutter 与新版分享长图",
+      "category": "note",
+      "keys": [
+        { "key": "clicfg_wenote_new_share_image_flutter_ios", "value": "1" },
+        { "key": "clicfg_wenote_new_share_image_ios", "value": "1" }
+      ]
+    },
+    {
+      "id": "note_source_title",
+      "title": "笔记新版来源标题",
+      "desc": "新版来源标题",
+      "category": "note",
+      "keys": [
+        { "key": "clicfg_wenote_new_source_title_ios", "value": "1" }
+      ]
+    },
+    {
+      "id": "note_attachment_limit",
+      "title": "笔记插件可添加的附件上限",
+      "desc": "附件上限",
+      "category": "note",
+      "keys": [
+        { "key": "clicfg_note_plug_max_attachment_count", "value": "参数配置" }
+      ]
+    },
+    {
+      "id": "note_cross_platform",
+      "title": "跨平台笔记页面与编辑模式",
+      "desc": "跨平台笔记",
+      "category": "note",
+      "keys": [
+        { "key": "clicfg_we_note_cross_platform_enable", "value": "1" },
+        { "key": "clicfg_we_note_cross_platform_edit_mode_enable", "value": "1" }
+      ]
+    },
+    {
+      "id": "message_batch_revoke",
+      "title": "批量撤回消息",
+      "desc": "批量撤回与折叠提示",
+      "category": "message",
+      "keys": [
+        { "key": "clicfg_msg_batch_revoke_enable", "value": "1" },
+        { "key": "clicfg_msg_revoke_fold_enable", "value": "1" }
+      ]
+    },
+    {
+      "id": "message_menu_order",
+      "title": "调整消息长按菜单顺序",
+      "desc": "长按菜单顺序",
+      "category": "message",
+      "keys": [
+        { "key": "clicfg_message_menu_order_adjustment", "value": "1" }
+      ]
+    },
+    {
+      "id": "message_media_fold_tips",
+      "title": "聊天中提示折叠成组的图片和视频",
+      "desc": "折叠成组提示",
+      "category": "message",
+      "keys": [
+        { "key": "clicfg_msg_media_group_fold_tips_enabled", "value": "1" }
+      ]
+    },
+    {
+      "id": "message_video_interaction",
+      "title": "聊天视频消息新版交互",
+      "desc": "新版交互",
+      "category": "message",
+      "keys": [
+        { "key": "clicfg_video_msg_new_interaction", "value": "1" }
+      ]
+    },
+    {
+      "id": "message_video_mirror",
+      "title": "发送视频/实况照片时校正镜像方向",
+      "desc": "视频镜像与实况照片镜像校正",
+      "category": "message",
+      "keys": [
+        { "key": "clicfg_video_normalize_mirror_transform", "value": "1" },
+        { "key": "clicfg_livephoto_normalize_mirror_transform", "value": "1" },
+        { "key": "clicfg_video_normalize_mirror_raw_max_sec", "value": "整数待核" }
+      ]
+    },
+    {
+      "id": "message_chat_album_mode",
+      "title": "聊天相册以卡片面板打开",
+      "desc": "卡片面板模式",
+      "category": "message",
+      "keys": [
+        { "key": "clicfg_chat_album_pagesheet_mode", "value": "1" }
+      ]
+    },
+    {
+      "id": "message_video_editor",
+      "title": "聊天视频新版编辑器",
+      "desc": "新版编辑器",
+      "category": "message",
+      "keys": [
+        { "key": "clicfg_chat_video_enable_new_editor", "value": "1" }
+      ]
+    },
+    {
+      "id": "message_media_editor_anim",
+      "title": "打开图片或视频编辑器的入场动画",
+      "desc": "入场动画",
+      "category": "message",
+      "keys": [
+        { "key": "clicfg_ios_media_editor_entrance_animation", "value": "1" }
+      ]
+    },
+    {
+      "id": "message_image_editor_remove_bg",
+      "title": "图片编辑器移除背景",
+      "desc": "图片移除背景",
+      "category": "message",
+      "keys": [
+        { "key": "clicfg_image_edit_remove_background", "value": "1" }
+      ]
+    },
+    {
+      "id": "message_choose_send_ok",
+      "title": "自己发送的消息显示发送成功标记",
+      "desc": "发送成功标记",
+      "category": "message",
+      "keys": [
+        { "key": "ShowSendOK", "value": "1" }
+      ]
+    },
+    {
+      "id": "message_file_ai_summary",
+      "title": "聊天文件菜单显示元宝总结",
+      "desc": "元宝总结",
+      "category": "message",
+      "keys": [
+        { "key": "EnableC2CFileAISummary", "value": "1" }
+      ]
+    },
+    {
+      "id": "message_new_browser_ui",
+      "title": "新版消息选择界面",
+      "desc": "新版选择界面",
+      "category": "message",
+      "keys": [
+        { "key": "clicfg_msg_browser_newui", "value": "1" }
+      ]
+    },
+    {
+      "id": "message_multi_select_contacts",
+      "title": "多选联系人时支持搜索消息",
+      "desc": "多选联系人搜索消息与新版样式",
+      "category": "message",
+      "keys": [
+        { "key": "clicfg_multi_select_contacts_msg_search_open_switch", "value": "1" },
+        { "key": "clicfg_multi_select_contacts_style_switch", "value": "1" }
+      ]
+    },
+    {
+      "id": "message_multi_select_batch",
+      "title": "消息多选时批量勾选",
+      "desc": "批量勾选",
+      "category": "message",
+      "keys": [
+        { "key": "clicfg_multi_select_msg_batch_select_open_switch", "value": "1" }
+      ]
+    },
+    {
+      "id": "message_multiselect_xiaowei",
+      "title": "多选聊天消息后显示「问小微」悬浮按钮",
+      "desc": "多选后问小微悬浮按钮",
+      "category": "message",
+      "keys": [
+        { "key": "clicfg_multiselect_msg_askxiaowei_open", "value": "1" }
+      ]
+    },
+    {
+      "id": "message_forward_confirm",
+      "title": "新版转发确认栏",
+      "desc": "转发确认栏",
+      "category": "message",
+      "keys": [
+        { "key": "clicfg_new_type_forward_confirm_bar", "value": "1" }
+      ]
+    },
+    {
+      "id": "message_multimsg_copy",
+      "title": "聊天消息多选工具栏显示「复制」",
+      "desc": "多选工具栏复制",
+      "category": "message",
+      "keys": [
+        { "key": "clicfg_multimsg_copy_open_type", "value": "1" }
+      ]
+    },
+    {
+      "id": "message_revoke_when_sending",
+      "title": "允许撤回发送中的消息",
+      "desc": "撤回发送中的消息",
+      "category": "message",
+      "keys": [
+        { "key": "clicfg_msg_revokewhensending_close", "value": "0" }
+      ]
+    },
+    {
+      "id": "message_raw_video",
+      "title": "视频消息可选择发送原视频",
+      "desc": "原视频选择",
+      "category": "message",
+      "keys": [
+        { "key": "clicfg_videomsg_rawvideo_close", "value": "0" }
+      ]
+    },
+    {
+      "id": "message_pat",
+      "title": "拍一拍延迟与撤回",
+      "desc": "发送延迟、双击撤回间隔、自己拍一拍延迟",
+      "category": "message",
+      "keys": [
+        { "key": "clicfg_pat_send_delay_interval", "value": "整数待核" },
+        { "key": "clicfg_pat_send_double_tap_revoke_interval", "value": "整数待核" },
+        { "key": "clicfg_self_pat_animated_emoji_play_delay", "value": "浮点参数" },
+        { "key": "DisableSendPat", "value": "0" }
+      ]
+    },
+    {
+      "id": "message_service_notice",
+      "title": "服务通知中折叠模板消息",
+      "desc": "模板消息折叠",
+      "category": "message",
+      "keys": [
+        { "key": "clicfg_service_notice_template_message_fold_switch", "value": "1" }
+      ]
+    },
+    {
+      "id": "message_float_window",
+      "title": "浮窗相关优化",
+      "desc": "创建动画与标题滚动",
+      "category": "message",
+      "keys": [
+        { "key": "clicfg_open_minimize_state_floating_view_create_animation", "value": "1" },
+        { "key": "clicfg_open_minimize_state_view_marquee", "value": "1" }
+      ]
+    },
+    {
+      "id": "message_quick_reply",
+      "title": "新版横幅快捷回复设置",
+      "desc": "快捷回复与内容显示设置",
+      "category": "message",
+      "keys": [
+        { "key": "clicfg_quick_reply_new_switch", "value": "1" },
+        { "key": "clicfg_quick_reply_show_content_setting", "value": "1" }
+      ]
+    },
+    {
+      "id": "album_send_optimizations",
+      "title": "相册发送优化",
+      "desc": "合并刷新、缓存缩略图、并行准备、延后压缩/读取、立即关闭面板、预生成缩略图、暂停上传",
+      "category": "album",
+      "keys": [
+        { "key": "clicfg_album_send_batch_session_refresh", "value": "1" },
+        { "key": "clicfg_album_send_cached_video_thumb", "value": "1" },
+        { "key": "clicfg_album_send_concurrent_videoinfo", "value": "1" },
+        { "key": "clicfg_album_send_defer_image_compress", "value": "1" },
+        { "key": "clicfg_album_send_defer_select_fetch", "value": "1" },
+        { "key": "clicfg_album_send_defer_video_fetch", "value": "1" },
+        { "key": "clicfg_album_send_instant_dismiss", "value": "1" },
+        { "key": "clicfg_album_send_precompute_masked_thumb", "value": "1" },
+        { "key": "clicfg_album_send_suspend_upload_while_inserting", "value": "1" }
+      ]
+    },
+    {
+      "id": "album_cache_ios",
+      "title": "iOS 相册缓存",
+      "desc": "相册缓存",
+      "category": "album",
+      "keys": [
+        { "key": "clicfg_album_cache_enable_ios", "value": "1" }
+      ]
+    },
+    {
+      "id": "album_scroll_select",
+      "title": "相册滑动多选参数",
+      "desc": "最小角度与距离",
+      "category": "album",
+      "keys": [
+        { "key": "clicfg_album_scrollselect_min_angle", "value": "整数待核" },
+        { "key": "clicfg_album_scrollselect_min_distance", "value": "整数待核" }
+      ]
+    },
+    {
+      "id": "album_swipe_confirm",
+      "title": "滑动关闭相册选择页时要求确认",
+      "desc": "滑动关闭确认",
+      "category": "album",
+      "keys": [
+        { "key": "clicfg_album_swipe_confirm_enable", "value": "1" }
+      ]
+    },
+    {
+      "id": "album_video_progress",
+      "title": "相册视频压缩进度刷新控制",
+      "desc": "进度刷新频率",
+      "category": "album",
+      "keys": [
+        { "key": "clicfg_video_compress_progress_throttle", "value": "1" }
+      ]
+    },
+    {
+      "id": "album_video_export_bg",
+      "title": "相册视频导出准备工作移至后台线程",
+      "desc": "导出准备后台线程",
+      "category": "album",
+      "keys": [
+        { "key": "clicfg_video_export_prepare_off_main_thread", "value": "1" }
+      ]
+    },
+    {
+      "id": "album_video_search_music",
+      "title": "视频编辑时输入关键词后搜索音乐",
+      "desc": "搜索音乐",
+      "category": "album",
+      "keys": [
+        { "key": "clicfg_video_edit_search_music_after_input", "value": "1" }
+      ]
+    },
+    {
+      "id": "album_batch_pic_save",
+      "title": "批量保存图片",
+      "desc": "批量保存图片",
+      "category": "album",
+      "keys": [
+        { "key": "clicfg_batch_pic_save_enable", "value": "1" }
+      ]
+    },
+    {
+      "id": "album_stereo",
+      "title": "相册视频编码保留立体声",
+      "desc": "保留立体声",
+      "category": "album",
+      "keys": [
+        { "key": "EnableStereoAudio", "value": "1" }
+      ]
+    },
+    {
+      "id": "migration_background",
+      "title": "聊天记录迁移支持后台任务",
+      "desc": "后台任务",
+      "category": "migration",
+      "keys": [
+        { "key": "clicfg_migration_enable_background_task", "value": "1" }
+      ]
+    },
+    {
+      "id": "migration_unified_start",
+      "title": "聊天记录迁移使用统一启动流程",
+      "desc": "统一启动流程",
+      "category": "migration",
+      "keys": [
+        { "key": "clicfg_migration_unified_start", "value": "1" }
+      ]
+    },
+    {
+      "id": "migration_media_dedup",
+      "title": "聊天记录迁移时对媒体文件去重",
+      "desc": "媒体去重",
+      "category": "migration",
+      "keys": [
+        { "key": "clicfg_migration_media_dedup_v2", "value": "待确认" }
+      ]
+    },
+    {
+      "id": "migration_tar",
+      "title": "聊天记录迁移时采用 TAR 打包",
+      "desc": "TAR 打包",
+      "category": "migration",
+      "keys": [
+        { "key": "clicfg_migration_tar_pack", "value": "待确认" }
+      ]
+    },
+    {
+      "id": "migration_roam_backup",
+      "title": "漫游备份支持后台任务",
+      "desc": "漫游备份后台任务",
+      "category": "migration",
+      "keys": [
+        { "key": "clicfg_roam_backup_enable_background_task", "value": "1" }
+      ]
+    },
+    {
+      "id": "migration_awdl",
+      "title": "备份时使用 AWDL 近距离传输",
+      "desc": "AWDL 传输",
+      "category": "migration",
+      "keys": [
+        { "key": "clicfg_backup_enable_awdl", "value": "待确认" }
+      ]
+    },
+    {
+      "id": "system_ios26_redesign",
+      "title": "iOS 26 新版液态玻璃界面",
+      "desc": "液态玻璃界面",
+      "category": "system",
+      "keys": [
+        { "key": "clicfg_ios26_redesign_enabled", "value": "1" }
+      ]
+    },
+    {
+      "id": "system_ipad_multiwindow",
+      "title": "iPadOS 26 多窗口",
+      "desc": "iPad 多窗口",
+      "category": "system",
+      "keys": [
+        { "key": "clicfg_ipad_multiwindow_ios26_enable", "value": "1" }
+      ]
+    },
+    {
+      "id": "system_ipad_notification",
+      "title": "iPad 主窗口未激活时显示通知",
+      "desc": "未激活显示通知",
+      "category": "system",
+      "keys": [
+        { "key": "clicfg_ipad_main_window_inactive_notification_enable", "value": "1" }
+      ]
+    },
+    {
+      "id": "system_notification_level",
+      "title": "iOS 分级通知",
+      "desc": "分级通知",
+      "category": "system",
+      "keys": [
+        { "key": "clicfg_notification_enable_multi_level_ios", "value": "1" }
+      ]
+    },
+    {
+      "id": "system_device_version_preview",
+      "title": "设置页预览设备版本",
+      "desc": "设备版本预览",
+      "category": "system",
+      "keys": [
+        { "key": "clicfg_enable_setting_device_version_preview", "value": "1" }
+      ]
+    },
+    {
+      "id": "system_storage_clean_confirm",
+      "title": "存储空间清理前加强确认提示",
+      "desc": "清理前加强确认",
+      "category": "system",
+      "keys": [
+        { "key": "clicfg_wcfileindex_enhance_clean_confirm", "value": "1" }
+      ]
+    },
+    {
+      "id": "system_about_kf_phone",
+      "title": "关于微信页的客服电话配置",
+      "desc": "客服电话配置",
+      "category": "system",
+      "keys": [
+        { "key": "clicfg_about_mm_kf_phone_num_config", "value": "整数待核" }
+      ]
+    },
+    {
+      "id": "system_accessibility",
+      "title": "辅助功能：修正文本选区",
+      "desc": "文本选区修正",
+      "category": "system",
+      "keys": [
+        { "key": "clicfg_accessibility_fix_selectedrange", "value": "整数待核" }
+      ]
+    },
+    {
+      "id": "system_account_pwd",
+      "title": "iOS 修改密码流程优化",
+      "desc": "修改密码优化",
+      "category": "system",
+      "keys": [
+        { "key": "clicfg_account_modify_pwd_opt_ios", "value": "1" }
+      ]
+    },
+    {
+      "id": "system_active_storage",
+      "title": "活跃存储检查周期",
+      "desc": "检查周期",
+      "category": "system",
+      "keys": [
+        { "key": "clicfg_activestorage_interval", "value": "整数待核" }
+      ]
+    },
+    {
+      "id": "system_notification_content_ui",
+      "title": "通知内容设置新版界面",
+      "desc": "新版通知内容设置",
+      "category": "system",
+      "keys": [
+        { "key": "clicfg_apns_content_new_setting_ui", "value": "1" }
+      ]
+    },
+    {
+      "id": "system_app_panel_dynamic",
+      "title": "聊天「+」面板动态配置",
+      "desc": "动态配置与更新时间",
+      "category": "system",
+      "keys": [
+        { "key": "clicfg_app_panel_dynamic_config", "value": "待确认" },
+        { "key": "clicfg_app_panel_dynamic_update_time", "value": "整数待核" }
+      ]
+    },
+    {
+      "id": "system_app_state",
+      "title": "应用离开活跃状态的时长",
+      "desc": "离开活跃时长",
+      "category": "system",
+      "keys": [
+        { "key": "clicfg_app_state_resign_duration", "value": "整数待核" }
+      ]
+    },
+    {
+      "id": "system_invite_friends",
+      "title": "首页和通讯录显示邀请朋友入口",
+      "desc": "邀请朋友入口与可选方式",
+      "category": "system",
+      "keys": [
+        { "key": "InviteFriendsControlFlags", "value": "3" },
+        { "key": "InviteFriendsInviteFlags", "value": "7" }
+      ]
+    },
+    {
+      "id": "system_qrcode",
+      "title": "个人二维码新版样式",
+      "desc": "新版样式、新朋友入口、统一页面",
+      "category": "system",
+      "keys": [
+        { "key": "clicfg_personal_qrcode_new_design_open_switch", "value": "1" },
+        { "key": "clicfg_personal_qrcode_new_friend_open_switch", "value": "1" },
+        { "key": "clicfg_unified_personal_qrcode_open_switch", "value": "1" }
+      ]
+    },
+    {
+      "id": "system_apple_watch",
+      "title": "Apple Watch 相关配置",
+      "desc": "网络模块、日志上传、文本输入、会话刷新、发送照片、超时",
+      "category": "system",
+      "keys": [
+        { "key": "clicfg_apple_watch_disable_mars_switch", "value": "1" },
+        { "key": "clicfg_apple_watch_log_upload_switch", "value": "1" },
+        { "key": "clicfg_apple_watch_protect_textinput_modelconf", "value": "字符串待核" },
+        { "key": "clicfg_apple_watch_refresh_session_duration_hours", "value": "整数待核" },
+        { "key": "clicfg_apple_watch_refresh_session_timeout", "value": "整数待核" },
+        { "key": "clicfg_apple_watch_send_photo_switch", "value": "1" },
+        { "key": "clicfg_apple_watch_session_request_drop_hours", "value": "整数待核" },
+        { "key": "clicfg_apple_watch_session_timeout_page_switch", "value": "1" }
+      ]
+    },
+    {
+      "id": "system_auto_clean_cache",
+      "title": "自动清理缓存策略",
+      "desc": "各业务缓存阈值、清理间隔、日志保留、扫描范围等",
+      "category": "system",
+      "keys": [
+        { "key": "clicfg_auto_clean_cache_biz_minkeep", "value": "待确认" },
+        { "key": "clicfg_auto_clean_cache_biz_threshold", "value": "待确认" },
+        { "key": "clicfg_auto_clean_cache_biz_threshold_brand", "value": "待确认" },
+        { "key": "clicfg_auto_clean_cache_biz_threshold_emoji", "value": "待确认" },
+        { "key": "clicfg_auto_clean_cache_biz_threshold_favorite", "value": "待确认" },
+        { "key": "clicfg_auto_clean_cache_biz_threshold_finder", "value": "待确认" },
+        { "key": "clicfg_auto_clean_cache_biz_threshold_game", "value": "待确认" },
+        { "key": "clicfg_auto_clean_cache_biz_threshold_liteapp", "value": "待确认" },
+        { "key": "clicfg_auto_clean_cache_biz_threshold_live", "value": "待确认" },
+        { "key": "clicfg_auto_clean_cache_biz_threshold_map", "value": "待确认" },
+        { "key": "clicfg_auto_clean_cache_biz_threshold_minitask", "value": "待确认" },
+        { "key": "clicfg_auto_clean_cache_biz_threshold_other", "value": "待确认" },
+        { "key": "clicfg_auto_clean_cache_biz_threshold_sns", "value": "待确认" },
+        { "key": "clicfg_auto_clean_cache_biz_threshold_ting", "value": "待确认" },
+        { "key": "clicfg_auto_clean_cache_biz_threshold_weapp", "value": "待确认" },
+        { "key": "clicfg_auto_clean_cache_biz_threshold_web", "value": "待确认" },
+        { "key": "clicfg_auto_clean_cache_cache_after_cancel", "value": "待确认" },
+        { "key": "clicfg_auto_clean_cache_clean_biz_flags", "value": "整数待核" },
+        { "key": "clicfg_auto_clean_cache_enable_default_policy", "value": "待确认" },
+        { "key": "clicfg_auto_clean_cache_enable_real_clean", "value": "待确认" },
+        { "key": "clicfg_auto_clean_cache_interval_mins", "value": "整数待核" },
+        { "key": "clicfg_auto_clean_cache_log_expire_days", "value": "整数待核" },
+        { "key": "clicfg_auto_clean_cache_report_sampling", "value": "整数待核" },
+        { "key": "clicfg_auto_clean_cache_scan_biz_flags", "value": "整数待核" },
+        { "key": "clicfg_auto_clean_cache_scan_ui_cache", "value": "待确认" },
+        { "key": "clicfg_auto_clean_cache_sleep_us", "value": "待确认" },
+        { "key": "clicfg_auto_clean_cache_total_threshold", "value": "待确认" }
+      ]
+    },
+    {
+      "id": "system_bgtask",
+      "title": "后台队列管理与后台任务",
+      "desc": "后台队列、扫描、搜索索引、性能告警、场景调度、快速列表与全量扫描",
+      "category": "system",
+      "keys": [
+        { "key": "clicfg_background_queue_mgr_enable", "value": "1" },
+        { "key": "clicfg_background_queue_mgr_enable_disk_scan", "value": "1" },
+        { "key": "clicfg_background_queue_mgr_enable_fts_index", "value": "1" },
+        { "key": "clicfg_background_queue_mgr_enable_kara", "value": "1" },
+        { "key": "clicfg_background_queue_mgr_perf_warning", "value": "1" },
+        { "key": "clicfg_background_queue_mgr_user_scene", "value": "1" },
+        { "key": "clicfg_bgtask_enabled", "value": "1" },
+        { "key": "clicfg_bgtask_fastlist_scan_all", "value": "1" },
+        { "key": "clicfg_bgtask_fastlist_scan_fast", "value": "1" },
+        { "key": "clicfg_bgtask_scanner_all", "value": "1" }
+      ]
+    },
+    {
+      "id": "system_bgfg",
+      "title": "前后台切换性能监控",
+      "desc": "长卡顿阈值、统计窗口、任务超时检查",
+      "category": "system",
+      "keys": [
+        { "key": "clicfg_bgfg_long_freeze_threshold", "value": "待确认" },
+        { "key": "clicfg_bgfg_recent_freeze_window", "value": "待确认" },
+        { "key": "clicfg_bgfg_task_timeout", "value": "待确认" },
+        { "key": "clicfg_bgfg_task_timeout_switch", "value": "1" }
+      ]
+    },
+    {
+      "id": "system_hardlink",
+      "title": "全量硬链接处理",
+      "desc": "硬链接处理与间隔",
+      "category": "system",
+      "keys": [
+        { "key": "clicfg_all_hardlink_interval", "value": "整数待核" },
+        { "key": "clicfg_all_hardlink_open", "value": "1" }
+      ]
+    },
+    {
+      "id": "system_amoeba",
+      "title": "Amoeba 监测配置",
+      "desc": "监测配置",
+      "category": "system",
+      "keys": [
+        { "key": "clicfg_amoeba_sentinel_kv_switch", "value": "1" }
+      ]
+    },
+    {
+      "id": "system_audio",
+      "title": "音频相关配置",
+      "desc": "设备启动耗时、输入静音修复、第三方应用检查、音频中断单元、代理状态次数、质量分析等",
+      "category": "system",
+      "keys": [
+        { "key": "clicfg_auaudiodevice_starttime_stat_enable_ios", "value": "1" },
+        { "key": "clicfg_audio_fix_input_muted", "value": "整数待核" },
+        { "key": "clicfg_audio_module_check_3rdapp_interval_v2", "value": "整数待核" },
+        { "key": "clicfg_audio_module_max_interrupt_unit", "value": "整数待核" },
+        { "key": "clicfg_audio_play_item_enter_squre_ios", "value": "1" },
+        { "key": "clicfg_audio_proxystate_count", "value": "整数待核" },
+        { "key": "clicfg_audio_quality_analysis_switch", "value": "1" },
+        { "key": "clicfg_audiomsg_blockspeaker_close", "value": "1" },
+        { "key": "clicfg_audiorecorder_fixcanntstart_close", "value": "1" }
+      ]
+    },
+    {
+      "id": "system_bluetooth",
+      "title": "蓝牙静默初始化",
+      "desc": "蓝牙静默初始化",
+      "category": "system",
+      "keys": [
+        { "key": "clicfg_bluetooth_common_force_silent_init", "value": "1" }
+      ]
+    },
+    {
+      "id": "system_ring_recommend",
+      "title": "屏蔽用户铃声推荐",
+      "desc": "屏蔽铃声推荐",
+      "category": "system",
+      "keys": [
+        { "key": "clicfg_block_user_ring_recommend", "value": "1" },
+        { "key": "clicfg_can_see_friend_new_ring_tip_enabled", "value": "1" }
+      ]
+    },
+    {
+      "id": "system_airplay",
+      "title": "若干秒后停止隔空播放",
+      "desc": "隔空播放停止",
+      "category": "system",
+      "keys": [
+        { "key": "clicfg_block_airplay_after_n_second", "value": "浮点参数" }
+      ]
+    },
+    {
+      "id": "system_flutter_misc",
+      "title": "Flutter 其他配置",
+      "desc": "状态机检查、忙线响应、全局快照转发、延迟开启小微会话等",
+      "category": "system",
+      "keys": [
+        { "key": "clicfg_allow_check_in_statemachine", "value": "待确认" },
+        { "key": "clicfg_allow_chose_response_invite_busy_err", "value": "待确认" },
+        { "key": "clicfg_allow_forward_to_clawbot_switch", "value": "1" },
+        { "key": "clicfg_allow_foward_by_global_snapshoot", "value": "1" },
+        { "key": "clicfg_chatbot_defer_start_session", "value": "待确认" },
+        { "key": "clicfg_chatbot_mini_tool_enable", "value": "待确认" },
+        { "key": "clicfg_chatbot_mini_tool_flutter_enable", "value": "待确认" }
+      ]
+    },
+    {
+      "id": "ad_duo",
+      "title": "广告：Duo 模式相关",
+      "desc": "Duo 画布、朋友圈广告处理、清理本地广告版本等",
+      "category": "ad",
+      "keys": [
+        { "key": "clicfg_ad_allow_duo_open_canvas_page", "value": "1" },
+        { "key": "clicfg_ad_duo_clean_local_ad_version", "value": "整数待核" },
+        { "key": "clicfg_ad_forbid_duo_process_timeline_ad", "value": "1" },
+        { "key": "clicfg_ad_forbid_duo_show_local_timeline_ad", "value": "1" }
+      ]
+    },
+    {
+      "id": "ad_ipad",
+      "title": "广告：iPad 相关",
+      "desc": "iPad 广告展示、链接打开方式",
+      "category": "ad",
+      "keys": [
+        { "key": "clicfg_ad_allow_ipad_show_config", "value": "1" },
+        { "key": "clicfg_ad_forbid_ipad_action_link_use_half_screen", "value": "1" }
+      ]
+    },
+    {
+      "id": "ad_canvas",
+      "title": "广告：画布与动态画布",
+      "desc": "画布资源预下载、分享兼容、视频检查、中间页、缩略图、动态画布准备",
+      "category": "ad",
+      "keys": [
+        { "key": "clicfg_ad_at_ad_forbid_pre_download_canvas_resource", "value": "1" },
+        { "key": "clicfg_ad_canvas_share_dynamic_load_compatible_xml", "value": "1" },
+        { "key": "clicfg_ad_canvas_video_forbid_check_wait_playing", "value": "1" },
+        { "key": "clicfg_ad_forbid_decode_ux_info_when_jump_canvas", "value": "1" },
+        { "key": "clicfg_ad_forbid_dynamic_canvas_share_use_thumb_data", "value": "1" },
+        { "key": "clicfg_ad_forbid_show_thumb_when_canvas_close", "value": "1" },
+        { "key": "clicfg_ad_open_canvas_forbid_jump_middle_page", "value": "1" },
+        { "key": "clicfg_ad_prepare_dynamic_canvas_on_exposure", "value": "1" },
+        { "key": "clicfg_ad_remove_static_canvas_share_info", "value": "1" },
+        { "key": "clicfg_ad_vangogh_forbid_open_ad_canvas_from_scheme", "value": "1" }
+      ]
+    },
+    {
+      "id": "ad_gameable",
+      "title": "广告：试玩广告预渲染",
+      "desc": "关闭试玩广告预渲染及默认策略",
+      "category": "ad",
+      "keys": [
+        { "key": "clicfg_ad_close_gameable_prerender_switch", "value": "1" },
+        { "key": "clicfg_ad_close_gameable_prerender_use_default_strategy", "value": "1" }
+      ]
+    },
+    {
+      "id": "ad_comment",
+      "title": "广告：评论相关",
+      "desc": "评论回退获取广告数据、取消广告主评论强制置顶、保留首条广告主评论",
+      "category": "ad",
+      "keys": [
+        { "key": "clicfg_ad_comment_fallback_get_ad_data_enable", "value": "1" },
+        { "key": "clicfg_ad_forbid_boss_comment_force_first", "value": "1" },
+        { "key": "clicfg_ad_forbid_hide_first_boss_comment", "value": "1" }
+      ]
+    },
+    {
+      "id": "ad_report",
+      "title": "广告：上报与统计",
+      "desc": "停止上报、技术指标、接口统计、图片类型、触摸位置等",
+      "category": "ad",
+      "keys": [
+        { "key": "clicfg_ad_close_report_dynamic_canvas_lib_version", "value": "1" },
+        { "key": "clicfg_ad_close_report_support_capability", "value": "1" },
+        { "key": "clicfg_ad_kv_tech_report", "value": "1" },
+        { "key": "clicfg_ad_report_conversion_online_click", "value": "1" },
+        { "key": "clicfg_ad_report_image_type", "value": "1" },
+        { "key": "clicfg_ad_report_kv_when_cgi_report_fail", "value": "1" },
+        { "key": "clicfg_ad_report_local_ad_list_when_pull_ad", "value": "整数待核" },
+        { "key": "clicfg_ad_report_pull_record", "value": "整数待核" },
+        { "key": "clicfg_ad_report_touch_position", "value": "1" }
+      ]
+    },
+    {
+      "id": "ad_preload",
+      "title": "广告：预加载配置",
+      "desc": "禁用预加载配置、动态 XML 预加载、普通/分享动态广告预加载条数",
+      "category": "ad",
+      "keys": [
+        { "key": "clicfg_ad_preload_config_disabled", "value": "1" },
+        { "key": "clicfg_ad_preload_config_dynamic_xml", "value": "字符串待核" },
+        { "key": "clicfg_ad_preload_count_config_normal_feed", "value": "字符串待核" },
+        { "key": "clicfg_ad_preload_count_config_share_feed", "value": "字符串待核" }
+      ]
+    },
+    {
+      "id": "ad_timeline",
+      "title": "广告：朋友圈广告相关",
+      "desc": "视频播放时长、头像异步更新、动态广告、选卡广告、展厅/商品画册播放数等",
+      "category": "ad",
+      "keys": [
+        { "key": "clicfg_ad_sns_ad_pull", "value": "1" },
+        { "key": "clicfg_ad_timeline_ad_video_playback_duration_limit", "value": "浮点参数" },
+        { "key": "clicfg_ad_timeline_async_update_avatar_info_detail_disable", "value": "1" },
+        { "key": "clicfg_ad_timeline_async_update_avatar_info_enable", "value": "1" },
+        { "key": "clicfg_ad_timeline_async_update_avatar_info_gap_interval", "value": "待确认" },
+        { "key": "clicfg_ad_timeline_click_quality_click_report_disabled", "value": "1" },
+        { "key": "clicfg_ad_timeline_comment_link_skip_ad_action_disabled", "value": "1" },
+        { "key": "clicfg_ad_timeline_common_interaction_shake_disabled", "value": "1" },
+        { "key": "clicfg_ad_timeline_dynamic_feed_disabled", "value": "1" },
+        { "key": "clicfg_ad_timeline_dynamic_feed_exposure_report_enable", "value": "1" },
+        { "key": "clicfg_ad_timeline_dynamic_feed_json_disabled", "value": "1" },
+        { "key": "clicfg_ad_timeline_dynamic_feed_layout_scale_disabled", "value": "1" },
+        { "key": "clicfg_ad_timeline_dynamic_feed_reload_dynamic_view_disabled", "value": "1" },
+        { "key": "clicfg_ad_timeline_limited_mode_against_ad_disabled", "value": "1" },
+        { "key": "clicfg_ad_timeline_lookbook_video_playing_count", "value": "整数待核" },
+        { "key": "clicfg_ad_timeline_no_click_expire_time_disabled", "value": "1" },
+        { "key": "clicfg_ad_timeline_operation_swap_ads_disable", "value": "1" },
+        { "key": "clicfg_ad_timeline_pick_card_filter_invisible_logic_disabled", "value": "1" },
+        { "key": "clicfg_ad_timeline_pick_card_friendly_toast_disabled", "value": "1" },
+        { "key": "clicfg_ad_timeline_showroom_video_playing_count", "value": "整数待核" }
+      ]
+    },
+    {
+      "id": "ad_misc",
+      "title": "广告：其他配置",
+      "desc": "振动强度、存储上限、合并转发、收藏、会话清理、广告标识、播放器实例等",
+      "category": "ad",
+      "keys": [
+        { "key": "clicfg_ad_break_frame_comment_vibrate_intensity", "value": "整数待核" },
+        { "key": "clicfg_ad_break_frame_view_cache_key_use_tid", "value": "1" },
+        { "key": "clicfg_ad_cubical_cover_hide_delay_config", "value": "浮点参数" },
+        { "key": "clicfg_ad_fetch_device_init_time", "value": "1" },
+        { "key": "clicfg_ad_forbid_combine_share_native_open_canvas", "value": "1" },
+        { "key": "clicfg_ad_forbid_combine_share_native_open_canvas_fav", "value": "1" },
+        { "key": "clicfg_ad_forbid_delete_break_frame_view", "value": "1" },
+        { "key": "clicfg_ad_forbid_dynamic_update_on_pull", "value": "1" },
+        { "key": "clicfg_ad_forbid_feedback_personalized_switch", "value": "1" },
+        { "key": "clicfg_ad_forbid_force_record_ad_when_ad_no_exposure", "value": "1" },
+        { "key": "clicfg_ad_forbid_normal_sight_only_use_media_size", "value": "1" },
+        { "key": "clicfg_ad_forbid_remove_gesture_when_video_pause", "value": "1" },
+        { "key": "clicfg_ad_forbidden_fetch_idfa_in_preloadwebview", "value": "1" },
+        { "key": "clicfg_ad_general_player_instance_manage_enable", "value": "1" },
+        { "key": "clicfg_ad_lite_app_update_interval_no_pkg", "value": "整数待核" },
+        { "key": "clicfg_ad_lite_app_update_interval_normal", "value": "整数待核" },
+        { "key": "clicfg_ad_open_finder_view_check_view_did_appear", "value": "1" },
+        { "key": "clicfg_ad_process_image_url", "value": "1" },
+        { "key": "clicfg_ad_push_msg_clear_day_threshold", "value": "整数待核" },
+        { "key": "clicfg_ad_remove_idfa_cache", "value": "1" },
+        { "key": "clicfg_ad_reset_timeline_limited_mode_changed_disabled", "value": "1" },
+        { "key": "clicfg_ad_session_forbid_delete_by_gap_config", "value": "1" },
+        { "key": "clicfg_ad_social_like_vibrate_intensity", "value": "整数待核" },
+        { "key": "clicfg_ad_storage_max_count", "value": "整数待核" },
+        { "key": "clicfg_ad_storage_max_count_forbid_use_config_number", "value": "1" },
+        { "key": "clicfg_ad_unsupported_avif", "value": "1" },
+        { "key": "clicfg_ad_video_h265_device_blacklist", "value": "字符串待核" }
+      ]
+    },
+    {
+      "id": "appbrand_ad",
+      "title": "小程序：广告",
+      "desc": "MB 预加载、显示广告、超时阈值",
+      "category": "appbrand",
+      "keys": [
+        { "key": "clicfg_appbrand_ad_enable_mb_preload", "value": "待确认" },
+        { "key": "clicfg_appbrand_ad_open", "value": "待确认" },
+        { "key": "clicfg_appbrand_ad_timeout_threshold", "value": "待确认" }
+      ]
+    },
+    {
+      "id": "appbrand_webview",
+      "title": "小程序：重新打开时关闭原有网页视图",
+      "desc": "关闭原有网页视图",
+      "category": "appbrand",
+      "keys": [
+        { "key": "clicfg_appbrand_close_all_webview_in_navigator_when_reopen", "value": "1" }
+      ]
+    },
+    {
+      "id": "appbrand_desktop",
+      "title": "小程序：桌面直播与购物车入口",
+      "desc": "桌面直播入口、购物车入口",
+      "category": "appbrand",
+      "keys": [
+        { "key": "clicfg_appbrand_desktop_live_entrance_enable", "value": "1" },
+        { "key": "clicfg_appbrand_desktop_shopping_bag_entrance_enable", "value": "1" }
+      ]
+    },
+    {
+      "id": "appbrand_handoff",
+      "title": "小程序：跨设备接力版本要求",
+      "desc": "跨设备接力版本要求",
+      "category": "appbrand",
+      "keys": [
+        { "key": "clicfg_appbrand_handoff_version_wrapper", "value": "字符串待核" }
+      ]
+    },
+    {
+      "id": "appbrand_game_split",
+      "title": "小程序：关闭小游戏多分包插件代码",
+      "desc": "关闭多分包插件代码",
+      "category": "appbrand",
+      "keys": [
+        { "key": "clicfg_appbrand_ios_game_close_split_multi_plugincode", "value": "1" }
+      ]
+    },
+    {
+      "id": "appbrand_material",
+      "title": "小程序：聊天中发送素材到小程序",
+      "desc": "素材入口与刷新间隔",
+      "category": "appbrand",
+      "keys": [
+        { "key": "clicfg_appbrand_open_material_conversation_entry", "value": "1" },
+        { "key": "clicfg_appbrand_open_material_req_interval_ios", "value": "整数待核" },
+        { "key": "clicfg_appbrand_open_material_url_message_entry", "value": "1" }
+      ]
+    },
+    {
+      "id": "appbrand_minitask",
+      "title": "小程序：新版迷你任务",
+      "desc": "新版迷你任务",
+      "category": "appbrand",
+      "keys": [
+        { "key": "clicfg_appbrand_open_minitask_new", "value": "1" }
+      ]
+    },
+    {
+      "id": "appbrand_wallet",
+      "title": "小程序：预取钱包内容",
+      "desc": "预取钱包内容",
+      "category": "appbrand",
+      "keys": [
+        { "key": "clicfg_appbrand_open_wallet_prefetch", "value": "1" }
+      ]
+    },
+    {
+      "id": "appbrand_qrcode",
+      "title": "小程序：二维码前缀",
+      "desc": "二维码前缀",
+      "category": "appbrand",
+      "keys": [
+        { "key": "clicfg_appbrand_qrcode_prefix", "value": "字符串待核" }
+      ]
+    },
+    {
+      "id": "appbrand_search",
+      "title": "小程序：搜索结果显示官方标识",
+      "desc": "官方标识",
+      "category": "appbrand",
+      "keys": [
+        { "key": "clicfg_appbrand_show_official_flag", "value": "1" }
+      ]
+    },
+    {
+      "id": "appbrand_shortlink",
+      "title": "小程序：菜单显示小程序短链接入口",
+      "desc": "短链接入口",
+      "category": "appbrand",
+      "keys": [
+        { "key": "clicfg_appbrand_switch_mpshortlink_menu_entry", "value": "1" }
+      ]
+    },
+    {
+      "id": "appbrand_usr_file",
+      "title": "小程序：用户文件空间使用统计",
+      "desc": "使用统计与扫描频率",
+      "category": "appbrand",
+      "keys": [
+        { "key": "clicfg_appbrand_usr_file_trace", "value": "1" },
+        { "key": "clicfg_appbrand_usr_file_trace_scan_freq", "value": "字符串待核" }
+      ]
+    },
+    {
+      "id": "appbrand_webaudio_bg",
+      "title": "小程序：切到后台时网页音频静音",
+      "desc": "后台网页音频静音",
+      "category": "appbrand",
+      "keys": [
+        { "key": "clicfg_appbrand_webaudio_ios_mute_on_bg", "value": "1" }
+      ]
+    },
+    {
+      "id": "official_account_audio",
+      "title": "公众号：音频播放器",
+      "desc": "新版音频播放器、音频收藏列表、播放下一条、滑动切换、语音控制",
+      "category": "official_account",
+      "keys": [
+        { "key": "clicfg_biz_audio_player_v2_enable", "value": "待确认" },
+        { "key": "clicfg_biz_mp_audio_favorite_list_enable", "value": "待确认" },
+        { "key": "clicfg_biz_mp_audio_next_enable", "value": "1" },
+        { "key": "clicfg_biz_mp_audio_player_enable", "value": "1" },
+        { "key": "clicfg_biz_mp_audio_player_enable_new", "value": "待确认" },
+        { "key": "clicfg_biz_mp_audio_swipe_mode_force_all_ios", "value": "1" },
+        { "key": "clicfg_biz_mp_audio_voice_control_enable", "value": "1" }
+      ]
+    },
+    {
+      "id": "official_account_feed",
+      "title": "公众号：信息流优化",
+      "desc": "封面预加载、优先展示通知、横版视频号卡片、闪烁统计、瀑布流",
+      "category": "official_account",
+      "keys": [
+        { "key": "clicfg_biz_brand_cover_image_preload_enable", "value": "1" },
+        { "key": "clicfg_biz_brand_notify_msg_priority_show_switch", "value": "1" },
+        { "key": "clicfg_biz_brand_tl_finder_card_horizontal_new_style", "value": "1" },
+        { "key": "clicfg_biz_brand_tl_flicker_report_switch", "value": "1" },
+        { "key": "clicfg_biz_mp_client_waterfall_enable", "value": "待确认" },
+        { "key": "clicfg_biz_mp_client_waterfall_switch_enable_ios", "value": "待确认" }
+      ]
+    },
+    {
+      "id": "official_account_conversation",
+      "title": "公众号：会话列表与通知",
+      "desc": "新版会话列表、隐藏群发内容、关闭通知重排、粉丝会话列表",
+      "category": "official_account",
+      "keys": [
+        { "key": "clicfg_biz_conversation_list_v2", "value": "1" },
+        { "key": "clicfg_biz_conv_mass_send_hide_enable", "value": "1" },
+        { "key": "clicfg_biz_close_notify_resort_ios", "value": "待确认" },
+        { "key": "clicfg_biz_fans_flutter_conv_list", "value": "1" }
+      ]
+    },
+    {
+      "id": "official_account_article",
+      "title": "公众号：文章页优化",
+      "desc": "评论语音输入、返回箭头、全局字体、图片缓存、HDR、原图",
+      "category": "official_account",
+      "keys": [
+        { "key": "clicfg_biz_mp_mm_cache_image_enable", "value": "1" },
+        { "key": "clicfg_biz_mp_page_comment_voice_input_enable_ios", "value": "1" },
+        { "key": "clicfg_biz_mp_page_nav_back_icon_arrow_enable_ios", "value": "1" },
+        { "key": "clicfg_biz_mp_page_use_global_font", "value": "1" },
+        { "key": "clicfg_biz_photo_account_support_hdr_ios", "value": "1" },
+        { "key": "clicfg_biz_photo_account_support_origin_ios", "value": "1" }
+      ]
+    },
+    {
+      "id": "official_account_editor",
+      "title": "公众号：编辑器与发布",
+      "desc": "编辑器内容块、图片编辑布局、发布地图推荐、实名提示",
+      "category": "official_account",
+      "keys": [
+        { "key": "clicfg_biz_editor_block_education_enable", "value": "待确认" },
+        { "key": "clicfg_biz_editor_block_features_enable", "value": "待确认" },
+        { "key": "clicfg_biz_native_editor_image_edit_xiaowei_enable_ios", "value": "1" },
+        { "key": "clicfg_biz_publish_map_recommend", "value": "待确认" }
+      ]
+    },
+    {
+      "id": "official_account_profile",
+      "title": "公众号：资料页与粉丝",
+      "desc": "新版菜单、左滑、最近阅读、粉丝联系人设置、打招呼盒子、消息入口",
+      "category": "official_account",
+      "keys": [
+        { "key": "clicfg_brand_profile_new_menu", "value": "1" },
+        { "key": "clicfg_brand_profile_recommend_view_swfitui", "value": "待确认" },
+        { "key": "clicfg_biz_profile_author_return_original_logic_ios", "value": "1" },
+        { "key": "clicfg_biz_profile_left_swipe_enable_ios", "value": "1" },
+        { "key": "clicfg_biz_profile_msg_recent_read_enable_v2_ios", "value": "1" },
+        { "key": "clicfg_biz_fans_contact_setting_enable", "value": "待确认" },
+        { "key": "clicfg_biz_fans_greet_box_enable_ios", "value": "1" },
+        { "key": "clicfg_biz_fans_message_expose_entrance_enable", "value": "1" }
+      ]
+    },
+    {
+      "id": "official_account_interaction",
+      "title": "公众号：互动与图片搜索",
+      "desc": "折叠互动内容区、图片搜索、显示图片搜索按钮",
+      "category": "official_account",
+      "keys": [
+        { "key": "clicfg_biz_interaction_block_fold_enable", "value": "待确认" },
+        { "key": "clicfg_biz_interaction_block_fold_enable_ios", "value": "待确认" },
+        { "key": "clicfg_biz_photo_search", "value": "待确认" },
+        { "key": "clicfg_biz_photo_search_ios", "value": "1" }
+      ]
+    },
+    {
+      "id": "official_account_brand",
+      "title": "公众号：品牌与直播相关",
+      "desc": "品牌内容、直播栏、开播提醒、视频分享到朋友圈、画布",
+      "category": "official_account",
+      "keys": [
+        { "key": "clicfg_brand_live_bar_show_max_time", "value": "整数待核" },
+        { "key": "clicfg_brand_live_control", "value": "整数待核" },
+        { "key": "clicfg_brand_live_open_notify_max_time", "value": "整数待核" },
+        { "key": "clicfg_brand_mp_video_share_timeline", "value": "1" },
+        { "key": "clicfg_brand_ad_rec_conflic_check_close", "value": "1" },
+        { "key": "clicfg_brand_canvas_disable_preserve_drawing_buffer_do_clear", "value": "1" },
+        { "key": "clicfg_brand_canvas_disable_retry_load_image_when_enter_fg", "value": "1" },
+        { "key": "clicfg_brand_ecs_auto_destroy_keeppos_switch_ios", "value": "1" }
+      ]
+    },
+    {
+      "id": "official_account_misc",
+      "title": "公众号：其他优化",
+      "desc": "文章字体、摘录分享、OpenTelemetry、OTel、音频图标红点等",
+      "category": "official_account",
+      "keys": [
+        { "key": "clicfg_ban_biz_mp_page_show_new_font", "value": "1" },
+        { "key": "clicfg_biz_ios_excerpt_share_image", "value": "1" },
+        { "key": "clicfg_biz_otel_trace_ios", "value": "待确认" },
+        { "key": "clicfg_biz_common_strategy_cgi_enable_ios", "value": "1" },
+        { "key": "clicfg_biz_disable_out_box_rec_feed_with_poi_ios", "value": "1" },
+        { "key": "clicfg_biz_metab_full_rollout_ios", "value": "1" },
+        { "key": "clicfg_biz_preload_flutter_share_engine_group", "value": "1" },
+        { "key": "clicfg_biz_use_like_tab_new_ui_enable", "value": "1" },
+        { "key": "clicfg_biz_timeline_setting_use_flutter", "value": "1" },
+        { "key": "clicfg_biz_timeline_ad_tools", "value": "1" },
+        { "key": "clicfg_biz_timeline_disable_search_bar", "value": "待确认" },
+        { "key": "clicfg_biz_timeline_enable_pic_preload", "value": "待确认" },
+        { "key": "clicfg_biz_timeline_profile_search_enable", "value": "待确认" },
+        { "key": "clicfg_biz_router_liteapp_widget", "value": "待确认" },
+        { "key": "clicfg_biz_send_private_msg_scope_enable", "value": "1" },
+        { "key": "clicfg_biz_strategy_app_foreground_trigger_ios", "value": "整数待核" },
+        { "key": "clicfg_biz_time_empty_list_resort_ios", "value": "整数待核" },
+        { "key": "clicfg_biz_unconditional_resort_enabled_ios", "value": "待确认" },
+        { "key": "clicfg_biz_chat_image_hero_animation", "value": "1" },
+        { "key": "clicfg_biz_chat_image_hero_animation_fallback", "value": "1" },
+        { "key": "clicfg_biz_client_feed_click_replace_ios", "value": "待确认" },
+        { "key": "clicfg_biz_client_filter_with_poi_ios", "value": "待确认" },
+        { "key": "clicfg_biz_disable_pic_text_scroll_list_ios", "value": "待确认" },
+        { "key": "clicfg_biz_register_show_go_to_real_name", "value": "待确认" },
+        { "key": "clicfg_biz_register_show_go_to_real_name_btn_ios", "value": "待确认" },
+        { "key": "clicfg_biz_webview_fts_right_icon_disable_by_scene_mp", "value": "字符串待核" }
+      ]
+    },
+    {
+      "id": "finder_live",
+      "title": "视频号：直播相关",
+      "desc": "新版直播入口、附近直播、投票、不感兴趣反馈",
+      "category": "finder",
+      "keys": [
+        { "key": "FinderNewLiveEntrySwitch", "value": "1" },
+        { "key": "FinderNewLiveEntryOnTopStorySwitch", "value": "1" },
+        { "key": "FinderNearbyLiveSwitch", "value": "1" },
+        { "key": "FinderLiveVotingSwitch", "value": "1" },
+        { "key": "FinderLiveFeedbackNotInterestedSwitch", "value": "1" }
+      ]
+    },
+    {
+      "id": "finder_profile",
+      "title": "视频号：个人主页",
+      "desc": "入口、更换封面、头部加载逻辑、秒剪模板、商品橱窗、红包活动",
+      "category": "finder",
+      "keys": [
+        { "key": "FinderMineTabProfileEntranceShouldClose", "value": "0" },
+        { "key": "FinderProfileCoverSettingShowEntrance", "value": "1" },
+        { "key": "FinderProfileUseNewHeaderLogic", "value": "1" },
+        { "key": "FinderProfileEnableMJTemplate", "value": "1" },
+        { "key": "FinderProfileProductWindowSwitch", "value": "1" },
+        { "key": "FinderProfileEnableRedPacketEvent", "value": "1" }
+      ]
+    },
+    {
+      "id": "finder_comment",
+      "title": "视频号：评论相关",
+      "desc": "自动展开回复、朋友评论跳转个人主页",
+      "category": "finder",
+      "keys": [
+        { "key": "FinderCommentAutoExpandSubcommentList", "value": "1" },
+        { "key": "FinderEnableFriendCommentJumpToProfile", "value": "1" }
+      ]
+    },
+    {
+      "id": "finder_club",
+      "title": "视频号：俱乐部",
+      "desc": "俱乐部入口与长按发布",
+      "category": "finder",
+      "keys": [
+        { "key": "FinderClubEntranceDarkLaunch", "value": "1" },
+        { "key": "FinderClubPostInLongPress", "value": "1" }
+      ]
+    },
+    {
+      "id": "finder_post",
+      "title": "视频号：发布相关",
+      "desc": "红包选择、提及设置入口、附公众号链接",
+      "category": "finder",
+      "keys": [
+        { "key": "FinderPostEnableSelectRedPacket", "value": "1" },
+        { "key": "FinderEnableShowWXMentionSwitchEntry", "value": "1" },
+        { "key": "FinderPostWithMpUrlSwitch", "value": "1" }
+      ]
+    },
+    {
+      "id": "finder_timeline",
+      "title": "视频号：动态入口",
+      "desc": "视频号动态入口",
+      "category": "finder",
+      "keys": [
+        { "key": "FinderTimelineEntry", "value": "1" }
+      ]
+    },
+    {
+      "id": "finder_prefetch",
+      "title": "视频号：预加载与缩略图",
+      "desc": "预加载内容流、预加载秒剪相机、低压缩缩略图",
+      "category": "finder",
+      "keys": [
+        { "key": "FinderEnableMJCameraPreload", "value": "1" },
+        { "key": "FinderThumbUseLowCompressMethod", "value": "1" },
+        { "key": "FinderPrefetchStreamSwitchNew", "value": "1" }
+      ]
+    },
+    {
+      "id": "finder_misc",
+      "title": "视频号：其他优化",
+      "desc": "推荐标签、音乐活动、引用小程序、未读数计入标签栏、清晰度优化",
+      "category": "finder",
+      "keys": [
+        { "key": "FinderSuggestTagViewShow", "value": "1" },
+        { "key": "FinderMusicEventUseHighlights", "value": "1" },
+        { "key": "IsShowFinderMiniAppReferenceEntry", "value": "1" },
+        { "key": "EnableFinderUnreadCountToTab", "value": "1" },
+        { "key": "clicfg_channel_enable_clarity_ios", "value": "整数待核" },
+        { "key": "clicfg_channel_enable_render_opt_yuv420_ios", "value": "1" },
+        { "key": "clicfg_channel_enable_lucid_ios", "value": "整数待核" },
+        { "key": "clicfg_channel_enable_sharpen_usetransinfo_ios", "value": "整数待核" },
+        { "key": "clicfg_channel_enable_sharpen_xlab_ios", "value": "整数待核" },
+        { "key": "clicfg_channel_sharpen_ios_device_release", "value": "1" },
+        { "key": "clicfg_channel_sharpen_ios_fileformat_limit", "value": "1" },
+        { "key": "clicfg_channel_enable_clarity_ios_device", "value": "整数待核" }
+      ]
+    },
+    {
+      "id": "other_c2c_video",
+      "title": "聊天视频编码与传输",
+      "desc": "自适应码率、H.265 转换、硬件/软件编码、HEIF、WXAM、大小与码率限制",
+      "category": "other",
+      "keys": [
+        { "key": "clicfg_adaptive_bitrate_adjustment_c2c_switch", "value": "1" },
+        { "key": "clicfg_adaptive_bitrate_adjustment_c2cstock_switch", "value": "1" },
+        { "key": "clicfg_adaptive_bitrate_adjustment_finder_switch", "value": "1" },
+        { "key": "clicfg_c2c_convert_to_h265_ios", "value": "1" },
+        { "key": "clicfg_c2c_convert_to_h265_ios_interval", "value": "整数待核" },
+        { "key": "clicfg_c2c_convert_to_h265_ios_limit", "value": "整数待核" },
+        { "key": "clicfg_c2c_download_heif", "value": "1" },
+        { "key": "clicfg_c2c_upload_heif", "value": "1" },
+        { "key": "clicfg_c2c_heif_max_iosversion", "value": "浮点参数" },
+        { "key": "clicfg_c2c_heif_max_size", "value": "整数待核" },
+        { "key": "clicfg_c2c_enable_hwvcodec2_encode_switch_v2", "value": "1" },
+        { "key": "clicfg_c2c_enable_swtranscoding_switch", "value": "1" },
+        { "key": "clicfg_c2c_swtrans_duration_limitation", "value": "整数待核" },
+        { "key": "clicfg_c2c_store_wxam_only", "value": "1" },
+        { "key": "clicfg_c2c_transfer_wxam", "value": "1" },
+        { "key": "clicfg_c2c_wxam_encode_newtool", "value": "整数待核" },
+        { "key": "clicfg_c2csns_max_video_bitrate", "value": "整数待核" },
+        { "key": "clicfg_c2csns_min_video_bitrate", "value": "整数待核" },
+        { "key": "clicfg_c2csns_max_video_size", "value": "整数待核" }
+      ]
+    },
+    {
+      "id": "other_c2c_params",
+      "title": "聊天其他参数",
+      "desc": "相册视频时长、自动下载压缩、转 H.265 停止上传、会话统计、图片摘要与指纹",
+      "category": "other",
+      "keys": [
+        { "key": "clicfg_c2c_album_max_duration", "value": "浮点参数" },
+        { "key": "clicfg_c2c_album_video_min_duration", "value": "整数待核" },
+        { "key": "clicfg_c2c_auto_download_compress_auto", "value": "1" },
+        { "key": "clicfg_c2c_compress_makezwh_fail", "value": "1" },
+        { "key": "clicfg_c2c_record_video_upload265_close", "value": "1" },
+        { "key": "clicfg_c2c_session_report_enable", "value": "整数待核" },
+        { "key": "clicfg_c2c_hearing_aid_enable_ios", "value": "1" },
+        { "key": "clicfg_c2c_rawv_download_recalldur", "value": "整数待核" },
+        { "key": "clicfg_c2c_rawv_download_recallper", "value": "整数待核" },
+        { "key": "clicfg_c2c_rawv_pre_recalldur", "value": "整数待核" },
+        { "key": "clicfg_c2c_rawv_pre_recallper", "value": "整数待核" },
+        { "key": "clicfg_c2c_rawv_recall_preload_open", "value": "1" },
+        { "key": "clicfg_c2c_replace_new_file_id_when_hit_cache", "value": "1" },
+        { "key": "clicfg_c2c_replace_record_new_file_id_when_hit_cache", "value": "1" },
+        { "key": "clicfg_caculate_image_originsourcemd5_close", "value": "1" },
+        { "key": "clicfg_caculate_image_pdqhash_close", "value": "1" },
+        { "key": "clicfg_caculate_image_phash_close", "value": "1" },
+        { "key": "clicfg_caculate_video_originsourcemd5_close", "value": "1" }
+      ]
+    },
+    {
+      "id": "other_cdn",
+      "title": "CDN 与网络",
+      "desc": "各媒体主机名、QUIC、IPv6、CDN 分组下载、连接协议、并发上传",
+      "category": "other",
+      "keys": [
+        { "key": "clicfg_cdn_c2c_sni_hostname", "value": "字符串待核" },
+        { "key": "clicfg_cdn_c2cupload_sni_hostname", "value": "待确认" },
+        { "key": "clicfg_cdn_friends_sni_hostname", "value": "字符串待核" },
+        { "key": "clicfg_cdn_group_download_capcity_ios", "value": "待确认" },
+        { "key": "clicfg_cdn_ipv6_continuous_failcount", "value": "待确认" },
+        { "key": "clicfg_cdn_ipv6_expire_seconds", "value": "待确认" },
+        { "key": "clicfg_cdn_nova_sni_hostname", "value": "待确认" },
+        { "key": "clicfg_cdn_open_c2cvoice_quic", "value": "字符串待核" },
+        { "key": "clicfg_cdn_open_wecom_streaming", "value": "待确认" },
+        { "key": "clicfg_cdn_quic_expire_seconds", "value": "待确认" },
+        { "key": "clicfg_cdn_snsupload_sni_hostname", "value": "待确认" },
+        { "key": "clicfg_cdndialtask_usetls", "value": "待确认" },
+        { "key": "clicfg_cgi_upload_concurrent_max", "value": "整数待核" }
+      ]
+    },
+    {
+      "id": "other_camera",
+      "title": "相机专业模式与其他",
+      "desc": "视频号专业模式、按场景判断、录制压缩、拍一拍参数",
+      "category": "other",
+      "keys": [
+        { "key": "clicfg_camera_enable_finder_pro_mode", "value": "1" },
+        { "key": "clicfg_camera_enable_pro_mode", "value": "1" },
+        { "key": "clicfg_camera_writer_compression_implementation", "value": "字符串待核" }
+      ]
+    },
+    {
+      "id": "other_audio_square",
+      "title": "音频广场自动播放",
+      "desc": "进入音频广场自动播放与电台播放方式",
+      "category": "other",
+      "keys": [
+        { "key": "clicfg_audio_radio_topline_play_route", "value": "待确认" },
+        { "key": "clicfg_audio_radio_topline_playtype", "value": "待确认" },
+        { "key": "clicfg_audio_square_enter_auto_play_ios", "value": "待确认" },
+        { "key": "clicfg_audio_square_enter_auto_play_android", "value": "其他平台" }
+      ]
+    },
+    {
+      "id": "other_brs",
+      "title": "BRS 业务配置",
+      "desc": "BRS 业务解耦、键值统计、信息流跟踪",
+      "category": "other",
+      "keys": [
+        { "key": "clicfg_brs_open_decouple", "value": "待确认" },
+        { "key": "clicfg_brs_open_report_kv", "value": "待确认" },
+        { "key": "clicfg_brs_timeline_tracer_enable_ios", "value": "待确认" }
+      ]
+    },
+    {
+      "id": "other_browse",
+      "title": "浏览模型与红点",
+      "desc": "浏览有/无红点模型、随机模型、概率阈值",
+      "category": "other",
+      "keys": [
+        { "key": "clicfg_browse_has_reddot_detail_name", "value": "待确认" },
+        { "key": "clicfg_browse_has_reddot_model_name", "value": "待确认" },
+        { "key": "clicfg_browse_model_probability_max_threshold", "value": "待确认" },
+        { "key": "clicfg_browse_model_probability_min_threshold", "value": "待确认" },
+        { "key": "clicfg_browse_none_reddot_detail_name", "value": "待确认" },
+        { "key": "clicfg_browse_none_reddot_model_name", "value": "待确认" },
+        { "key": "clicfg_browse_random_model_active", "value": "待确认" },
+        { "key": "clicfg_browse_random_model_reddot_count_threshold", "value": "待确认" }
+      ]
+    },
+    {
+      "id": "other_cbt",
+      "title": "小微 Flutter 相关",
+      "desc": "转发问小微、快捷指令、多选、无气泡、引用、TTS 等",
+      "category": "other",
+      "keys": [
+        { "key": "clicfg_cbt_forward_ask_xiaowei_for_android", "value": "其他平台" },
+        { "key": "clicfg_cbt_forward_ask_xiaowei_with_sug_for_android", "value": "其他平台" },
+        { "key": "clicfg_cbt_refer_support", "value": "待确认" },
+        { "key": "clicfg_cbt_refer_support_android", "value": "其他平台" },
+        { "key": "clicfg_cbt_refer_support_ohos", "value": "其他平台" }
+      ]
+    },
+    {
+      "id": "other_chat_dictation",
+      "title": "聊天听写其他配置",
+      "desc": "听写模型预热、图标展示、iLink、响应时间、上下文设置、等待时长",
+      "category": "other",
+      "keys": [
+        { "key": "clicfg_chat_dictation_attachment_active_user_migration", "value": "1" },
+        { "key": "clicfg_chat_dictation_attachment_inactive_user_offline", "value": "1" },
+        { "key": "clicfg_chat_dictation_command_33", "value": "1" },
+        { "key": "clicfg_chat_dictation_disable_prewarm_model", "value": "1" },
+        { "key": "clicfg_chat_dictation_icon_show_type", "value": "待确认" },
+        { "key": "clicfg_chat_dictation_ilink", "value": "1" },
+        { "key": "clicfg_chat_dictation_max_resp_time", "value": "待确认" },
+        { "key": "clicfg_chat_dictation_upload_analyzed_context", "value": "1" },
+        { "key": "clicfg_chat_dictation_upload_context", "value": "1" },
+        { "key": "clicfg_chat_dictation_upload_self_context", "value": "1" },
+        { "key": "clicfg_chat_dictation_wait_duration", "value": "整数待核" },
+        { "key": "clicfg_chat_dictation_wait_endflag", "value": "1" }
+      ]
+    },
+    {
+      "id": "other_chatbot",
+      "title": "聊天机器人",
+      "desc": "音频优化、采样率、从云端加载消息、本地消息保留、多人/普通通话、资源下载等",
+      "category": "other",
+      "keys": [
+        { "key": "clicfg_chatbot_audio_opt", "value": "1" },
+        { "key": "clicfg_chatbot_audio_opt2", "value": "1" },
+        { "key": "clicfg_chatbot_audiosamplerate", "value": "整数待核" },
+        { "key": "clicfg_chatbot_audiosubtype", "value": "整数待核" },
+        { "key": "clicfg_chatbot_msg_cloud_load", "value": "待确认" },
+        { "key": "clicfg_chatbot_msg_local_cache_days", "value": "待确认" },
+        { "key": "clicfg_chatbot_multitalk_enable", "value": "1" },
+        { "key": "clicfg_chatbot_normal_voip_enable", "value": "1" },
+        { "key": "clicfg_chatbot_record_cancel_fix", "value": "1" },
+        { "key": "clicfg_chatbot_reddot_disable_foreground_fetch", "value": "待确认" },
+        { "key": "clicfg_chatbot_res_enable_download", "value": "1" },
+        { "key": "clicfg_chatbot_new_msg_separator", "value": "待确认" },
+        { "key": "clicfg_chatbot_rmio_nnaec_value", "value": "待确认" }
+      ]
+    },
+    {
+      "id": "other_chat",
+      "title": "聊天其他优化",
+      "desc": "背景清理、搜索表情延迟收起键盘、热词、预加载、机器人音频等",
+      "category": "other",
+      "keys": [
+        { "key": "clicfg_chat_background_clean", "value": "1" },
+        { "key": "clicfg_chat_disable_dolby_video_compress", "value": "1" },
+        { "key": "clicfg_chat_emoticon_search_delay_hide_keyboard_time", "value": "整数待核" },
+        { "key": "clicfg_chat_hot_word_upload_context", "value": "1" },
+        { "key": "clicfg_chat_preload_maxsize", "value": "整数待核" },
+        { "key": "clicfg_chat_room_qrcode_access_open_switch", "value": "1" },
+        { "key": "clicfg_chat_voice_trans_menuwidth", "value": "整数待核" },
+        { "key": "clicfg_chat_voice_trans_waitDuration", "value": "整数待核" }
+      ]
+    },
+    {
+      "id": "other_misc",
+      "title": "其他杂项",
+      "desc": "WeChat Out、聊天统计、页面统计、群收款、广告预加载等",
+      "category": "other",
+      "keys": [
+        { "key": "WCOEntranceSwitch", "value": "1" },
+        { "key": "clicfg_19943_extra_watched_pages", "value": "待确认" },
+        { "key": "clicfg_aapay_bubble_to_liteapp_switch", "value": "1" },
+        { "key": "clicfg_cara_enable", "value": "1" },
+        { "key": "clicfg_cara_consume_session_enable", "value": "1" },
+        { "key": "clicfg_cara_consume_session_sort_log", "value": "待确认" },
+        { "key": "clicfg_cara_join_live_quality_predict_interval", "value": "待确认" },
+        { "key": "clicfg_bigfile_hutong_download", "value": "字符串待核" },
+        { "key": "clicfg_capture_video_editor_second_cut_promotion_enabled", "value": "1" },
+        { "key": "clicfg_camerascan_recent_photo_bubble_last_time", "value": "浮点参数" },
+        { "key": "clicfg_business_jump_change_time_point_v2", "value": "1" },
+        { "key": "clicfg_appmsg_emoticon_cdn", "value": "1" },
+        { "key": "clicfg_appmsg_friendseenlist_card", "value": "字符串待核" }
+      ]
+    }
+  ]
+}
